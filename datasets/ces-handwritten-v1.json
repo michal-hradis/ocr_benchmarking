@@ -1,0 +1,138 @@
+{
+  "format": "ocrbench.dataset-manifest",
+  "version": 1,
+  "name": "ces-handwritten-v1",
+  "description": "10 pages of modern Czech handwriting (various writers, simple layout, phone photos and scans): prose, a poem, a recipe and school notes. PAGE XML transcribed using ScribbleSense and manually checked/corrected. Source: Jakubovic.",
+  "samples": [
+    {
+      "id": "5lp6qDm_",
+      "image": "../dev_data/ces_handwritten/images/5lp6qDm_.jpeg",
+      "gt": "../dev_data/ces_handwritten/page/5lp6qDm_.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "ba329d8ae818771b6965cb9cf83fab2bc0fc6108a17060aa9bceb9bc29ed227b",
+      "gt_sha256": "035e4fd0f69d58452a89808162f959667675ab43a4a3a2d78cfedf00c6f81ecc"
+    },
+    {
+      "id": "900630307_29850784524527478_8500098777075082562_n",
+      "image": "../dev_data/ces_handwritten/images/900630307_29850784524527478_8500098777075082562_n.jpg",
+      "gt": "../dev_data/ces_handwritten/page/900630307_29850784524527478_8500098777075082562_n.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "f91bb2d6e9b209bb34c28c827e8ed539eed8e206cb2dea94aa646932c7ff2829",
+      "gt_sha256": "df77b660ff6b80f78885bfa3957f66c5f2e1ceb83cd40ed3c56ab185b3a64aec"
+    },
+    {
+      "id": "906071038_1452185080448832_5136158675139732212_n",
+      "image": "../dev_data/ces_handwritten/images/906071038_1452185080448832_5136158675139732212_n.jpg",
+      "gt": "../dev_data/ces_handwritten/page/906071038_1452185080448832_5136158675139732212_n.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "0f9eb5d2a0cd018bed8fbb7af1949f6535b12a58e73d2c430ecded48b6675984",
+      "gt_sha256": "124aac7d11a629adcf2c186202a7e3730883d949f249ff7231b963afc1d401db"
+    },
+    {
+      "id": "907401167_1693172652424067_8823426431486548070_n",
+      "image": "../dev_data/ces_handwritten/images/907401167_1693172652424067_8823426431486548070_n.jpg",
+      "gt": "../dev_data/ces_handwritten/page/907401167_1693172652424067_8823426431486548070_n.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "210f4f1c687384bcdf7e2f7355cbbe7fc10774b0825d1820d3b4e1fe3fa18129",
+      "gt_sha256": "fadce2a91825db01d8f2a4c414b3a6b7b020162234088d40054901aabc7f6eab"
+    },
+    {
+      "id": "910868613_1006516149171935_8044785588665734356_n",
+      "image": "../dev_data/ces_handwritten/images/910868613_1006516149171935_8044785588665734356_n.jpg",
+      "gt": "../dev_data/ces_handwritten/page/910868613_1006516149171935_8044785588665734356_n.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "96d48751cbbe2599bec9552aca8aaaa76ae8cc21865ea63c1eeea32785d74030",
+      "gt_sha256": "6c085231a3828a4b4c0984ac3c29b0207bd9a694ecb42cf0b618c015fa5edf49"
+    },
+    {
+      "id": "910879123_996261296414274_1653483350435644909_n",
+      "image": "../dev_data/ces_handwritten/images/910879123_996261296414274_1653483350435644909_n.jpg",
+      "gt": "../dev_data/ces_handwritten/page/910879123_996261296414274_1653483350435644909_n.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "727db0a66325510761b4bb60cdc61a9ef9cd98af0e49ece5576fca589a78b88c",
+      "gt_sha256": "aca38ea751756b85732e90f31ebaa93ead2391e5a65e394e4f95ae9783b24a66"
+    },
+    {
+      "id": "912467944_4519954021653735_5821538246337729016_n",
+      "image": "../dev_data/ces_handwritten/images/912467944_4519954021653735_5821538246337729016_n.jpg",
+      "gt": "../dev_data/ces_handwritten/page/912467944_4519954021653735_5821538246337729016_n.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "c0dd8a2c63fb7ce58319a305433c17ac49050efce68887aa46b88d658563d545",
+      "gt_sha256": "cf1921fa2bfd8af66a76226cbaf41d94bbbef20840758f3bbce5f1e51308c367"
+    },
+    {
+      "id": "913028287_2330148351112178_8512415346488599472_n",
+      "image": "../dev_data/ces_handwritten/images/913028287_2330148351112178_8512415346488599472_n.jpg",
+      "gt": "../dev_data/ces_handwritten/page/913028287_2330148351112178_8512415346488599472_n.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "bd290b6afcee398b3cff352b4b04ea3b23e1814c9c9a5e36f506d0142ac76e64",
+      "gt_sha256": "9e40ffc014802cfbe2fadec8827c5423db7417bb261bbc91e5daeccdec87bf13"
+    },
+    {
+      "id": "913924334_29267096229599287_479339816017135366_n",
+      "image": "../dev_data/ces_handwritten/images/913924334_29267096229599287_479339816017135366_n.jpg",
+      "gt": "../dev_data/ces_handwritten/page/913924334_29267096229599287_479339816017135366_n.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "9f0a313a4decd22c28437d3fbec72a624d0782ea349f541a5707f98e72f72c58",
+      "gt_sha256": "6dfcbc0c0e803fb068832c403cfb6eb932786074191172e56ce06e6ac5bdbc9a"
+    },
+    {
+      "id": "WVu0exI4",
+      "image": "../dev_data/ces_handwritten/images/WVu0exI4.jpeg",
+      "gt": "../dev_data/ces_handwritten/page/WVu0exI4.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "cfba273a4eba4470c438f749ee848ce9fb284f65414df92ec1ac6cd4e0823530",
+      "gt_sha256": "73cda9e15dcd0aa36b79bafbe4fe3668c6a030735372818eef3056a60b0c5509"
+    }
+  ]
+}

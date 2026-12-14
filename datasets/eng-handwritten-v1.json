@@ -1,0 +1,138 @@
+{
+  "format": "ocrbench.dataset-manifest",
+  "version": 1,
+  "name": "eng-handwritten-v1",
+  "description": "10 pages of modern English handwriting (various writers, simple single-column layout, phone photos and scans) copying printed prose and one poem. PAGE XML transcribed using ScribbleSense and manually checked/corrected. Source: Jakubovic.",
+  "samples": [
+    {
+      "id": "20261113_142851",
+      "image": "../dev_data/eng_handwritten/images/20261113_142851.jpg",
+      "gt": "../dev_data/eng_handwritten/page/20261113_142851.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "eng"
+      ],
+      "split": "test",
+      "image_sha256": "9abc4f66afd916360b443cfe8b6bcdfd4f27f9a11bc2574d594a72ced264712e",
+      "gt_sha256": "7dceaf39c2bf8672a45eab8345ff7304f97de9b935705167d33ccb4b725cd4b4"
+    },
+    {
+      "id": "907301003_1655829052680163_3973144695100194481_n",
+      "image": "../dev_data/eng_handwritten/images/907301003_1655829052680163_3973144695100194481_n.jpg",
+      "gt": "../dev_data/eng_handwritten/page/907301003_1655829052680163_3973144695100194481_n.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "eng"
+      ],
+      "split": "test",
+      "image_sha256": "37528a262acc193f08fd550655f8530478f2181108db898c03c7b6836b3d92d9",
+      "gt_sha256": "5f8689a12a95103c898acd1833e2c328fc7fa21a8e3be1435b06720297732236"
+    },
+    {
+      "id": "915059250_3013953775624544_7528682586358535593_n",
+      "image": "../dev_data/eng_handwritten/images/915059250_3013953775624544_7528682586358535593_n.jpg",
+      "gt": "../dev_data/eng_handwritten/page/915059250_3013953775624544_7528682586358535593_n.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "eng"
+      ],
+      "split": "test",
+      "image_sha256": "f0f5595c7a6a1891f2b9e99a0dc31e19ef69d91a483d2b61adece38bb4eafe37",
+      "gt_sha256": "f7260b248dd4a129538aeb1ab3cfccf88def451cf46dd4cca6eae1272997ca0c"
+    },
+    {
+      "id": "918196277_1141081461669914_6086762809647944972_n",
+      "image": "../dev_data/eng_handwritten/images/918196277_1141081461669914_6086762809647944972_n.png",
+      "gt": "../dev_data/eng_handwritten/page/918196277_1141081461669914_6086762809647944972_n.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "eng"
+      ],
+      "split": "test",
+      "image_sha256": "acb03a8c809f93309e7358c199dd41ca0a598169661434e209688c82b6a1584d",
+      "gt_sha256": "41f3021fe93c05733bde4d2a3b1e2702ce70a6fbb7ea9daf0d4531157e74dd14"
+    },
+    {
+      "id": "919343315_1815401543078015_8112907162451191127_n",
+      "image": "../dev_data/eng_handwritten/images/919343315_1815401543078015_8112907162451191127_n.jpg",
+      "gt": "../dev_data/eng_handwritten/page/919343315_1815401543078015_8112907162451191127_n.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "eng"
+      ],
+      "split": "test",
+      "image_sha256": "dd09e804fe4b2450c4f7a2b6a97ccc874b2f279862e4c2b96c5020a3e5a55ad1",
+      "gt_sha256": "5e32657004f1108d89c531aa295aa65f9be49121e617d0adc3f7659136a96315"
+    },
+    {
+      "id": "919998768_1400772078803771_786665998813400436_n",
+      "image": "../dev_data/eng_handwritten/images/919998768_1400772078803771_786665998813400436_n.jpg",
+      "gt": "../dev_data/eng_handwritten/page/919998768_1400772078803771_786665998813400436_n.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "eng"
+      ],
+      "split": "test",
+      "image_sha256": "7018efe33f4fca1fbe597ae3d1a121f4058b831de6f6dcc4ead63b7cc57c6842",
+      "gt_sha256": "46aff724b461fb28949d1e03526f0343bf129331eb314e5b0885b4f6ceef600b"
+    },
+    {
+      "id": "IWwV0Jbx",
+      "image": "../dev_data/eng_handwritten/images/IWwV0Jbx.jpeg",
+      "gt": "../dev_data/eng_handwritten/page/IWwV0Jbx.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "eng"
+      ],
+      "split": "test",
+      "image_sha256": "3b385eab6a1c8f386a45423f2714289a790c2a404fa8480c6787a522b5f59fbc",
+      "gt_sha256": "52aed98f2f6a22c9be412055eef949d452318431a03f8829c061797e4a908ffd"
+    },
+    {
+      "id": "NjP4RvKL",
+      "image": "../dev_data/eng_handwritten/images/NjP4RvKL.jpeg",
+      "gt": "../dev_data/eng_handwritten/page/NjP4RvKL.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "eng"
+      ],
+      "split": "test",
+      "image_sha256": "b4bdd0be38308c66edbc90d344d18767030b8206248336343c138ec6b06fd80f",
+      "gt_sha256": "ed504b511a4d59a6dfc087c6c400ed5024dbb5221ae315b315fa0e5b39ee86ac"
+    },
+    {
+      "id": "g4hRVF5y",
+      "image": "../dev_data/eng_handwritten/images/g4hRVF5y.jpeg",
+      "gt": "../dev_data/eng_handwritten/page/g4hRVF5y.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "eng"
+      ],
+      "split": "test",
+      "image_sha256": "db5960a76a77e3e06fb6b57c53cd7e4690f3e78ee08c792a1b4e2fa719119c4c",
+      "gt_sha256": "c4511660be2d877d5780480dc6f29c9c5db66e32101971e96c4358addc8f7539"
+    },
+    {
+      "id": "lB3TXWv1",
+      "image": "../dev_data/eng_handwritten/images/lB3TXWv1.jpeg",
+      "gt": "../dev_data/eng_handwritten/page/lB3TXWv1.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "eng"
+      ],
+      "split": "test",
+      "image_sha256": "2f645b8ad6f5ed90199353007c00bcc07099bb473cba8d88a20fb328f18f90dd",
+      "gt_sha256": "67b6603d771166020cbeb1b16e1d23a51d6b83e8d4080b5f170c015b1f8e840e"
+    }
+  ]
+}

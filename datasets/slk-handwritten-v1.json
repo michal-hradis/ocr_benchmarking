@@ -1,0 +1,138 @@
+{
+  "format": "ocrbench.dataset-manifest",
+  "version": 1,
+  "name": "slk-handwritten-v1",
+  "description": "10 pages of modern Slovak handwriting (various writers, simple layout, phone photos, scans and screenshots of handwritten study notes). PAGE XML transcribed using ScribbleSense and manually checked/corrected. Source: Jakubovic.",
+  "samples": [
+    {
+      "id": "910229213_1135654669357632_6879447933022391603_n",
+      "image": "../dev_data/slk_handwritten/images/910229213_1135654669357632_6879447933022391603_n.jpg",
+      "gt": "../dev_data/slk_handwritten/page/910229213_1135654669357632_6879447933022391603_n.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "slk"
+      ],
+      "split": "test",
+      "image_sha256": "b0454e9dcc725e3b4bfaea25a7958ebec8e9db131b995b5a2734fa1eac36d7af",
+      "gt_sha256": "5a1623c2c0b4f105724220db0407fd47559a509e8923dd44cf23778b2993cc06"
+    },
+    {
+      "id": "916021384_1124518330294633_7219198943603475069_n",
+      "image": "../dev_data/slk_handwritten/images/916021384_1124518330294633_7219198943603475069_n.jpg",
+      "gt": "../dev_data/slk_handwritten/page/916021384_1124518330294633_7219198943603475069_n.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "slk"
+      ],
+      "split": "test",
+      "image_sha256": "41de0fe803409a001eea986359dfa9e63ea19bc4f4cbbda9fd79e94d8e7dc529",
+      "gt_sha256": "307d09b8c0553fc624595542495c7913d98243657a8894792065d6e7191e1dd4"
+    },
+    {
+      "id": "fdxMMLwl",
+      "image": "../dev_data/slk_handwritten/images/fdxMMLwl.jpeg",
+      "gt": "../dev_data/slk_handwritten/page/fdxMMLwl.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "slk"
+      ],
+      "split": "test",
+      "image_sha256": "e5ab5386b2975c78e9c82d7b87c5ae8c129a4a81cd8aec168290e849fe745bd6",
+      "gt_sha256": "5cf91f0222e98219b1a25921114971e2c5fb2b6a7d8c9a0357947d073ecba311"
+    },
+    {
+      "id": "ow75eEKj",
+      "image": "../dev_data/slk_handwritten/images/ow75eEKj.jpeg",
+      "gt": "../dev_data/slk_handwritten/page/ow75eEKj.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "slk"
+      ],
+      "split": "test",
+      "image_sha256": "c474ac676729b0c5d6221853e8e90b2645e4759e3914f941c8710abf17186e36",
+      "gt_sha256": "3c7106c95db1de8628d597649d867027df289d21519c1b24ac4e1716173c76ba"
+    },
+    {
+      "id": "screenshot-2026-11-18-17-57-12",
+      "image": "../dev_data/slk_handwritten/images/screenshot-2026-11-18-17-57-12.png",
+      "gt": "../dev_data/slk_handwritten/page/screenshot-2026-11-18-17-57-12.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "slk"
+      ],
+      "split": "test",
+      "image_sha256": "6c4341e068441cdaa2b66d8fb3c3442982d20292cf2bf886a07f05bf43a1a97d",
+      "gt_sha256": "080efcd74f792e36684aa00635516a585b6ff901ec94a6550e3f578788e0fe96"
+    },
+    {
+      "id": "screenshot-2026-11-18-17-58-04",
+      "image": "../dev_data/slk_handwritten/images/screenshot-2026-11-18-17-58-04.png",
+      "gt": "../dev_data/slk_handwritten/page/screenshot-2026-11-18-17-58-04.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "slk"
+      ],
+      "split": "test",
+      "image_sha256": "1125bbd5dbf501a5145c3c771f0c823e49c32171faaf5ff4ebb295b3b5020b50",
+      "gt_sha256": "df36b12e63195c1b90d6bdf4ea07b5910f17f9366943bbfc272dd7170d2effcc"
+    },
+    {
+      "id": "screenshot-2026-11-18-17-58-39",
+      "image": "../dev_data/slk_handwritten/images/screenshot-2026-11-18-17-58-39.png",
+      "gt": "../dev_data/slk_handwritten/page/screenshot-2026-11-18-17-58-39.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "slk"
+      ],
+      "split": "test",
+      "image_sha256": "b75e48a92829ee6b6f85fc5af31cae9a9eb64b55e8e1cfdd3e207ff533bd291f",
+      "gt_sha256": "3d0e10e8e5738ff142b9589a0c8389722845180feb33cbc92fac8f002d970417"
+    },
+    {
+      "id": "screenshot-2026-11-18-17-59-08",
+      "image": "../dev_data/slk_handwritten/images/screenshot-2026-11-18-17-59-08.png",
+      "gt": "../dev_data/slk_handwritten/page/screenshot-2026-11-18-17-59-08.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "slk"
+      ],
+      "split": "test",
+      "image_sha256": "f8767b055bdaedc1378a9baaf9e004648aa757e2b1e293b3ffaff135f59790f6",
+      "gt_sha256": "aa20f448ead822b399db3c8728a7a096794b0130a2a8c88615d0f659744053e9"
+    },
+    {
+      "id": "screenshot-2026-11-19-16-52-14",
+      "image": "../dev_data/slk_handwritten/images/screenshot-2026-11-19-16-52-14.png",
+      "gt": "../dev_data/slk_handwritten/page/screenshot-2026-11-19-16-52-14.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "slk"
+      ],
+      "split": "test",
+      "image_sha256": "97144c181fbc7a7ad6d06935f6212978002ceb7a77a6909e1fd1681a5da99a27",
+      "gt_sha256": "05892eab2e46ffa51601c809be3c95b80d4cf0f706dd43a51f1d2f65f08b27cf"
+    },
+    {
+      "id": "screenshot-2026-11-19-16-54-27",
+      "image": "../dev_data/slk_handwritten/images/screenshot-2026-11-19-16-54-27.png",
+      "gt": "../dev_data/slk_handwritten/page/screenshot-2026-11-19-16-54-27.xml",
+      "unit": "page",
+      "doc_type": "handwritten",
+      "language": [
+        "slk"
+      ],
+      "split": "test",
+      "image_sha256": "90806346639d3196e75c5ecb68f8087a3c7460174fbea8e892ced45c06244ae9",
+      "gt_sha256": "49ecc2ae9f2416610c889d7566fa4f67f70b2b0dab5f2c94799610fa03ecc1ae"
+    }
+  ]
+}
