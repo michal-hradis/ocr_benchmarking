@@ -52,6 +52,8 @@ Unknown fields are errors, so typos do not pass silently. A new field or a chang
 
 [`datasets/dev-01.json`](../datasets/dev-01.json) references the local development set. It expects the files in `dev_data/data_01/`, which is ignored by Git and is not distributed. Currently that set holds 7 full pages.
 
+[`ces-brno-hwr-paragraphs-v1`](../datasets/ces-brno-hwr-paragraphs-v1.json) follows the same pattern: 161 paragraph crops of Czech handwriting from the Brno HWR test split, expected in `dev_data/brno_hwr_paragraph/`. [`scripts/prepare_brno_hwr.py`](../scripts/prepare_brno_hwr.py) builds that folder and the manifest. The data is not distributed. See [the results](results/2026-12-brno-hwr-paragraphs.md) for a description and the benchmark.
+
 ## Reference extraction from PAGE XML
 
 - **Versions.** Any namespace `http://schema.primaresearch.org/PAGE/gts/pagecontent/<date>` is accepted. Coordinates may be given as `points="x,y …"` or, in the 2009/2010 schemas, as `<Point>` children.
