@@ -10,7 +10,7 @@ A test set of 161 paragraph crops of modern Czech handwriting, and the results o
 
 - **Content.** Each sample is one paragraph cropped from a handwritten page (test split of the Brno HWR dataset), with `unit` `paragraph`.
 - **Size.** A sample has 1 to 20 reference lines (median 4) and 7 to 581 characters (median 98). There are 24 single-line samples, and 41 crops are narrower than 400 px.
-- **Reference.** PAGE XML with one `TextRegion` and line-level `TextEquiv` per sample.
+- **Reference.** PAGE XML with one `TextRegion` and line-level `TextEquiv` per sample. The handwriting is copied from printed texts, and the reference is the original printed text.
 - **Known reference defects.** Three lines contain U+FFFD (`�`), each counted as one character that no engine can match. This affects samples `Brno_HWR-10064_r000`, `Brno_HWR-10153_r000` and `Brno_HWR-mfq201_0000000396_r003`.
 - **Labels added.** The source manifest has only IDs, paths, `unit` and checksums. The repository manifest adds `language` `ces`, `doc_type` `handwritten` and split `test`. IDs, sample order and checksums are unchanged.
 
@@ -40,4 +40,5 @@ Pending.
 
 ## Caveats
 
-- **Possible PERO advantage.** It has not been checked whether the PERO models used here were trained on other parts of Brno HWR, or whether PERO output was used when the reference was made. Either would favour PERO.
+- **Reference source.** The writers copied printed texts by hand, and the reference is the original printed text, not a transcription of an OCR output, so no PERO output is in it. Where a writer departed from the printed text (a skipped, added or misspelled word), the reference does not match the handwriting, and every engine is charged for it.
+- **PERO training data.** It has not yet been confirmed that the PERO models used here were not trained on Brno HWR. The maintainer is checking this.
