@@ -1,0 +1,2101 @@
+{
+  "format": "ocrbench.dataset-manifest",
+  "version": 1,
+  "name": "ces-brno-hwr-paragraphs-v1",
+  "description": "161 paragraph crops (test split) of modern Czech handwriting from the Brno HWR dataset, one text region each, with line-level PAGE XML reference.",
+  "samples": [
+    {
+      "id": "Brno_HWR-00004_r001",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00004_r001.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00004_r001.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "8d6b43a62f4da4ab74512acc1f98c2ceb8868210bdb399bb1036b47c81ff69d6",
+      "gt_sha256": "032ee1842bf46bfba685551f3b0325924c5eb2e513715be3d38a76d1975d212c"
+    },
+    {
+      "id": "Brno_HWR-00004_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00004_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00004_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "5bf456b54ab94e22f8f7355508a285c71d61b2b2a4ec03d14a061b52714e18ba",
+      "gt_sha256": "7d6e22c97e7311844908c9baadc4b37b99f6b398c76741dd2cc29e94894cf1fc"
+    },
+    {
+      "id": "Brno_HWR-00006_r002",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00006_r002.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00006_r002.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "2c08de98b45c8fe5dd8442add2f01c683fbed3d98e1af6ce685024160e051eca",
+      "gt_sha256": "a2c3d68e20fb8f832b8a6152b93f82601128bfa300abe26cc06299549a78896f"
+    },
+    {
+      "id": "Brno_HWR-00006_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00006_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00006_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "87c5c5f0b41e37d9bfa97cc0d6d00cf3df4869f656cc9a9ab58ed86b368fd104",
+      "gt_sha256": "2b205c0a335c6f8fb378655b7d49c805a80647da8b5d7b7bc257012a7ab3545f"
+    },
+    {
+      "id": "Brno_HWR-00010_r000",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00010_r000.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00010_r000.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "1c386fc423730b77a0f354b6f4ac9f5c79b3ec5c1e9a26e566fde72dbc7e78fc",
+      "gt_sha256": "a4fdeb44acfda6e6da4d022d63d647e9615e11e29660d4b0d85f376ee43c31b6"
+    },
+    {
+      "id": "Brno_HWR-00010_r001",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00010_r001.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00010_r001.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "5977038e63dd6304900390d82f24de2d71bb58bd6588bb4a030c989a096ed004",
+      "gt_sha256": "78db0eed76283a8af05dd86b47a4b7284129d446491e6a27c0392a8bb6acd190"
+    },
+    {
+      "id": "Brno_HWR-00016_r000",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00016_r000.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00016_r000.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "872cc98c22e261e090bccf3404e6ac59c3970cb8837e1768e7b1cb192a80ebf4",
+      "gt_sha256": "edc48a06372b68b5a8fac2190500fd92f1b8067645378dd906f6ea381ef38df5"
+    },
+    {
+      "id": "Brno_HWR-00016_r006",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00016_r006.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00016_r006.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "bcd3b0c27915c10cfff891e5fa6959bec69dc9e332bc3ae059b1b56e23a7ffa3",
+      "gt_sha256": "cede33f00d968d7c2eda645b94872af059790c6086722b5eccc6704bdfa4e598"
+    },
+    {
+      "id": "Brno_HWR-00016_r009",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00016_r009.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00016_r009.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "97d9aad62837b8200412c9122998989d01f40bb2094d305bf8929cc2f45fddb7",
+      "gt_sha256": "850a80cdd807f5e700b2d0b4d44def4be9c23c9bff9437468870a70130d8f067"
+    },
+    {
+      "id": "Brno_HWR-00016_r010",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00016_r010.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00016_r010.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "52f740c1a1793c88620eb00c6e464a586527a65b842af84d94c94cbccb51bfb8",
+      "gt_sha256": "f3b11a39efdc73c3b6036ad5a636b5caa85d0e0666b2ce4dd4ff0cfe2bbe3e8f"
+    },
+    {
+      "id": "Brno_HWR-00022_r000",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00022_r000.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00022_r000.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "173565da75949d361e0983b6544de44f007d06a32707eae3bc023e2f192606b1",
+      "gt_sha256": "06b861e27ddbf9203542cfa6a376a862b08db408448f8f5b08cb8839116076e0"
+    },
+    {
+      "id": "Brno_HWR-00022_r003",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00022_r003.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00022_r003.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "e2fc14a236c9a8e81351fd6deb084d1d93624558396163e89ac6891df3c3f67d",
+      "gt_sha256": "7d966b5c8d5f344f897aaf517317de1233342241ff0c8f8a73896d203dbad36d"
+    },
+    {
+      "id": "Brno_HWR-00022_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00022_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00022_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "c2f33822fdea2455320f446a10c2b9df72adffefaf32f3dc7f46453a57998704",
+      "gt_sha256": "e5c6bdbd836715be6baa85cf104cabfd7427e05c444c1d189b3444d67d15530f"
+    },
+    {
+      "id": "Brno_HWR-00028_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00028_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00028_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "281cb1d1e6c87d59466e578a04a4b168a0d55a293cd7f1a1001af48a43dbca67",
+      "gt_sha256": "01d4ba5e881f4d29cb0aff38ced3f39916556602550e6d98974e56a48ffaabdb"
+    },
+    {
+      "id": "Brno_HWR-00028_r005",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00028_r005.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00028_r005.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "bbeb78e929395c7e3b6c9d681898bab05f6994cab0554b82f27cb7fe0197fe59",
+      "gt_sha256": "bc382e0b669d7342e13f9240063571f8170240c7cf230830bc2c48b342ef282f"
+    },
+    {
+      "id": "Brno_HWR-00028_r006",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00028_r006.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00028_r006.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "68c80e13d1b60fc0a9c4aa082c1e86888f8f30c804f5fa8d5747eba6e86df3ab",
+      "gt_sha256": "e5a126544d7e78b1d7a7d3867732d5875b1f0ea67fd5a8648435a61ee8052cae"
+    },
+    {
+      "id": "Brno_HWR-00028_r007",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00028_r007.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00028_r007.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "aefc950cd02a1172ada7f66930bcb6409cc7fda09d29bd8862cd282add7c3598",
+      "gt_sha256": "3c4a98604b493f98f65a0cb7e0d4526ba7fa706551c7033b2f6f17458c1e8285"
+    },
+    {
+      "id": "Brno_HWR-00029_r002",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00029_r002.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00029_r002.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "78d294ea66cedd6f2ec7e1c319c6fc1f9aa51cc2ad2656cc77222e25f6b39d90",
+      "gt_sha256": "06a4fd5a26b7e2625a48f81da3c51275b3f684792188f1b8c15020021bb23c00"
+    },
+    {
+      "id": "Brno_HWR-00029_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00029_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00029_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "9ba8fd5397cdcd7c94dc451710503686bc34bf4ffd83757635b46085dfa3a983",
+      "gt_sha256": "08ac34d4d7c165f21d48cc1bbb74a8216e80d40bbe8445bb2e46fb9854c15178"
+    },
+    {
+      "id": "Brno_HWR-00029_r005",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00029_r005.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00029_r005.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "097334aeaaaaf110046fa0b27f1c6cace008e91930a4d9898b9fec4ba1e3f190",
+      "gt_sha256": "91a8b2413356b7c4e3b98bc5da084a59323dce92c567939a043989b224fe4e44"
+    },
+    {
+      "id": "Brno_HWR-00029_r006",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00029_r006.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00029_r006.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "f4aeeb10e030111ed920210390a22393b589f24afb2e5176588d98f65e7991a4",
+      "gt_sha256": "0939b724609d5ed8185960c7806e2dae3036da133bec6f3fddfbe27c552bc6f9"
+    },
+    {
+      "id": "Brno_HWR-00029_r007",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00029_r007.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00029_r007.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "4b605a14a7294767ececd4f5558f0486e6ada44f13742bce6b66e1a636bbbe24",
+      "gt_sha256": "4072057174aa3a92f5d961f36669c5eb4a3e50426bce53fbefd5ba32d1c5bee3"
+    },
+    {
+      "id": "Brno_HWR-00030_r000",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00030_r000.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00030_r000.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "1d458370635089bd251fdcb4d832630a78b20d84a14f5428894249eab6ea5bb7",
+      "gt_sha256": "7e2b63a6ed2cdd3b5368d295580d76f1506fc46ee5542ea83d4c726ea16f9298"
+    },
+    {
+      "id": "Brno_HWR-00030_r003",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00030_r003.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00030_r003.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "a624921bd7a87c297d4dfb7dc1dc53057fff43e1209e1d885ecf4ce9a1f5e5f6",
+      "gt_sha256": "43822ba70c507adb01236eb2c0f2f31dc8ba09e7cb7c97818886ce8c4a7097b1"
+    },
+    {
+      "id": "Brno_HWR-00030_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00030_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00030_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "f85d95a7e98230418a6d510ab73c35972ece55666a788e921565f30cafb12dbe",
+      "gt_sha256": "0f4163e9a3e3f6403280667eee7982e76aa1ea60430ca4aba64218308cb3bd4d"
+    },
+    {
+      "id": "Brno_HWR-00045_r002",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00045_r002.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00045_r002.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "920cddc44d7174afbbcaec5eab1814c85ef89a8903433c993308459102cf34ea",
+      "gt_sha256": "6fa68a08545e55bc52c2d1930da4249159bca035ef5918e26b3d11c073cbed2d"
+    },
+    {
+      "id": "Brno_HWR-00045_r005",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00045_r005.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00045_r005.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "29154d87cb9a5a767e25a5cb05bc857acb413a88e8310094d1c5da1890d95197",
+      "gt_sha256": "dfc269f594de601d29fd759f018d0bfa038946cc107c9210aead96f59b6d87ed"
+    },
+    {
+      "id": "Brno_HWR-00045_r006",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00045_r006.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00045_r006.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "b75fdd91429d820b48f715e953712ccfac76669c1d3782145c1a49583bfc1396",
+      "gt_sha256": "77277ac6af432fe6e251077830f88b632d0d2ff0f6ebe7abbcbc107f621275fb"
+    },
+    {
+      "id": "Brno_HWR-00045_r007",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00045_r007.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00045_r007.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "6e66604ed2a45a2852aa69098884eab3c8ddf86eb8915803e1abbd8680584ce3",
+      "gt_sha256": "fb77efa03e60237b7ecffbaade3be7016e447def412710e427b8624543ea0af2"
+    },
+    {
+      "id": "Brno_HWR-00045_r008",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00045_r008.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00045_r008.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "61f57c81af3889d05c74d861ce92d05b0ea579d02f29116912464eb868c9bc8d",
+      "gt_sha256": "7a599252fbc6562738574a8bc56664d06adc673ba083826d99998558a1851892"
+    },
+    {
+      "id": "Brno_HWR-00045_r009",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00045_r009.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00045_r009.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "db310fb3d536b1db1d50f19f3d3548545621e76439dd5768e936ea3b55b5fbc0",
+      "gt_sha256": "6b1428609ab16da41d1adc605023dfd6748342b1ce6eda6339fec4f70c0f82a5"
+    },
+    {
+      "id": "Brno_HWR-00046_r001",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00046_r001.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00046_r001.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "074a60aa917d5564c26ee802626f136fa30e72f969ba59e217b3474453c39c68",
+      "gt_sha256": "5c3c9391c8abde875ab0b41da93806df0b803b3c8a956d92af4d20e4777f8d48"
+    },
+    {
+      "id": "Brno_HWR-00046_r002",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00046_r002.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00046_r002.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "d650a48fbfb70e70bce3f78792aaebca3d8509d1eaac3eb4dc48529cc542974d",
+      "gt_sha256": "533b12ee6caf042c1edf827ff9aea1a857d7f75ecfd41af0d26bff3acf9460db"
+    },
+    {
+      "id": "Brno_HWR-00046_r005",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00046_r005.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00046_r005.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "ac35cf5736b74b67a8e0c4c8a5d470037ed3ce0299a30a6c00cdbbc2ab940137",
+      "gt_sha256": "716813a4bb528fd0028c0e630ffc7e97d33eacfbab0bcfdcd47db66dced45408"
+    },
+    {
+      "id": "Brno_HWR-00046_r006",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00046_r006.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00046_r006.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "0a8f46c7ac64011ed85a5c54ab432de1e743c4b4b41a1938acc1c66e7b62345e",
+      "gt_sha256": "87fad42479c27f1394ccf2db150f1318cf427b58b58fe0d0e5875546ad1e33b3"
+    },
+    {
+      "id": "Brno_HWR-00052_r001",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00052_r001.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00052_r001.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "f1ed944e56703345a42f483f5d0a1321c95a7851ea21b1358c6f47f2c97e7dd8",
+      "gt_sha256": "dc39c9ace1c03d5e36b31aff89b386c1088ac2efbe38d6ea69d92c5b11083471"
+    },
+    {
+      "id": "Brno_HWR-00052_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00052_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00052_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "eb7ce4892bd4a46a353041e4012aba23a57d8a9005e10db9704b9fee94d88eca",
+      "gt_sha256": "afbfef73f0335a82513aa31a9e902425651f0059cc79575eaa4a7223e1e78793"
+    },
+    {
+      "id": "Brno_HWR-00061_r002",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00061_r002.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00061_r002.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "5935cb0002b206c71af4b7866a545aec1c11444bd325f2edb3bf920392614793",
+      "gt_sha256": "cba6c443af3df8d78bc52dcf1c7113f414d191ea1959def35242d7cdf7a19843"
+    },
+    {
+      "id": "Brno_HWR-00061_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00061_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00061_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "a00bdea9620add27f75923b168d1b3b738d7f74c0df8917f799023657dd12340",
+      "gt_sha256": "5b7fdcd86876a3c3363adca26e66ba61dc4606f69f5c73f3e6a20745e57783f3"
+    },
+    {
+      "id": "Brno_HWR-00061_r005",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00061_r005.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00061_r005.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "19aa14f37883b62371b050bbdb7ca01cafbe4d979ab1008d4400a584f83f4f8b",
+      "gt_sha256": "f76c5ccb877cceac4c28edf720dd9ce5e276259141483d90a481e63b2b59769d"
+    },
+    {
+      "id": "Brno_HWR-00062_r002",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00062_r002.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00062_r002.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "415fdc9a867e6b354f37fdfb5f9f0bf54b3259d2567d63b5c5df2152d0fb8267",
+      "gt_sha256": "2e7243fd77b70c537979bf74504cadca88b15bcfa181fa4c6ef5ad85af4180f2"
+    },
+    {
+      "id": "Brno_HWR-00062_r003",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00062_r003.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00062_r003.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "578da3fc934000960293c51e8c3c474876354fd26952c4b3d9bd7cf0265e7cf7",
+      "gt_sha256": "340f1008bbe31d6c9e178708cdfedd9e0525f38b65e9d78fdf19b358ff8bc388"
+    },
+    {
+      "id": "Brno_HWR-00062_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00062_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00062_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "87feccfdd12262b8d9e700e65003a22d54ae0e0bb644aa8efe10ce383a168fe8",
+      "gt_sha256": "44f30b6b64502a6d7ab427bd29e17df6719cd5e8ad45ff3117476805582ec374"
+    },
+    {
+      "id": "Brno_HWR-00062_r005",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00062_r005.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00062_r005.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "ddee24bd16cf7a26d048c9588940c17f26e97cd7111471c38aed84a2dd1871d3",
+      "gt_sha256": "3a544649b39db4578637c04d10ce4ec637c1168efade995508f32b74743c2154"
+    },
+    {
+      "id": "Brno_HWR-00062_r006",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00062_r006.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-00062_r006.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "6695383a4447f136f1b41905e94e070811f9a19f64dff9521dfaa5f17ca0555e",
+      "gt_sha256": "da6daf50a71848191501f7b5b22c9d8f3e1c8e284e54e0f03c857144d59f3db4"
+    },
+    {
+      "id": "Brno_HWR-10001_r001",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10001_r001.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10001_r001.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "85b79b88eddcb8863f92048d209961c0afdb8d72d02c0fed1052dffdcbdc58c2",
+      "gt_sha256": "96edf9ea75253599d028e8d7f4de510062f41565bb492cd679448e8c1eba8821"
+    },
+    {
+      "id": "Brno_HWR-10007_r001",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10007_r001.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10007_r001.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "a5a3cb4220d5e804b345db1b48f9340f0f84e1ff8a24e50347a6253a99ae6903",
+      "gt_sha256": "7cf26bbeb7fd576d919e9715074f387f6bb45451e02514313b1a7830597f1d4d"
+    },
+    {
+      "id": "Brno_HWR-10007_r002",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10007_r002.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10007_r002.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "bdcef87420d352d4b874e864e657ede30404769613b054d13192a7d4955b5247",
+      "gt_sha256": "14cae767e4d7635ec259d93814beb8ed21fd76b0a90cea2fa6b2ec6a111f930a"
+    },
+    {
+      "id": "Brno_HWR-10008_r000",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10008_r000.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10008_r000.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "b9f925c25c6559edd0116c701ab9112bf12f5be22035ad4a30e5eff01b5159e0",
+      "gt_sha256": "64ed7eb7a84c80bdb31bfeaeee7a47eac8b6caaf20e33719c80975a42546c033"
+    },
+    {
+      "id": "Brno_HWR-10008_r002",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10008_r002.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10008_r002.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "d9c15b84ce29abe2679932ff02912e0064d5a669c9c69dcbc4e175f01491220e",
+      "gt_sha256": "035304c16071b30955e522fc770997e0b4fc47f4b529e9a3d2f7688c7126b80d"
+    },
+    {
+      "id": "Brno_HWR-10008_r003",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10008_r003.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10008_r003.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "5305eb75b1430a84523b9bcb30c69c05dd67fae88485c4fefd63d9bc9073f0f8",
+      "gt_sha256": "afdc9119b73d07a078142409f8217e6fdbfc3d8b97e9d517ea9ec080c6dfeb08"
+    },
+    {
+      "id": "Brno_HWR-10013_r003",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10013_r003.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10013_r003.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "21653f971bba64acf09e80527ba1cf41643452a5b0b98d7534c29a12f1825870",
+      "gt_sha256": "36c1f513dc57f9cade6fdca8cab47411d7c1fc29da8c157ef59a0404184d86b9"
+    },
+    {
+      "id": "Brno_HWR-10013_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10013_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10013_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "cdbb2ed631c5d4ac129085a9837b25bc02288b0261d9cdd2320358bc9aafdffe",
+      "gt_sha256": "994642765e8f0e939d1c729cefc5d01cb8922a4ed77b9ff81b46f345697006ca"
+    },
+    {
+      "id": "Brno_HWR-10014_r001",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10014_r001.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10014_r001.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "2fdc8db1d379abecc2b52ebf1add425de1f7997b9f1579d63932a92dfbc80dfc",
+      "gt_sha256": "d492cc115bc16350b522ef4a3617b7b5983e80e9b5f89e8bd36661e19d36e12b"
+    },
+    {
+      "id": "Brno_HWR-10014_r002",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10014_r002.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10014_r002.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "cb2440261fcf2f01084249add5217abf9e2f8939d01ff6f729e73a9448dad6bf",
+      "gt_sha256": "2e37d5fc9767ca78c90f1290ce87495fd0fccb2d34740b0749ddd86acc8bd1de"
+    },
+    {
+      "id": "Brno_HWR-10014_r003",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10014_r003.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10014_r003.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "b9024d1f4cf6d60be42715746f86fdc78a85d4d8252ba83c3b2a0972488493f9",
+      "gt_sha256": "6c3842b196ab502f3165e0b863280e35684720d688e7eba0a9516e7a18a51b8a"
+    },
+    {
+      "id": "Brno_HWR-10018_r002",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10018_r002.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10018_r002.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "23379fa0cd39043cf9049ce4e4267e2c57884a8d7e6e82906c95d04c3160e59f",
+      "gt_sha256": "6102892bcd31f6783cca582617822bb6d3acf011867e843dd2ec604532a7403c"
+    },
+    {
+      "id": "Brno_HWR-10018_r003",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10018_r003.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10018_r003.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "87689abdd1e145c1a9652082268a5bf7ba9e2ea6ba1dd2705507920c39d7c83e",
+      "gt_sha256": "384040fffca70236976c51942ad99170f90d1bd308df9dbf666db176faad99d9"
+    },
+    {
+      "id": "Brno_HWR-10018_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10018_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10018_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "a51e26444ebda56dd77f581a1f58bae05ad1afde6984adf3e77d30d687e5dcfa",
+      "gt_sha256": "f76d5f6e58241b551df3f35f350ce6c7874220ada6f673a2b3cd96e9a9160bc4"
+    },
+    {
+      "id": "Brno_HWR-10018_r005",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10018_r005.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10018_r005.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "eeca23fe0b6a5f62c8b900d3bcb59cf0383df6ec48a03e64565940f30a8b1920",
+      "gt_sha256": "26b6691cf19d8516dc4ce73fa6753f481296d20769fa62a8476d90cecfe75ca5"
+    },
+    {
+      "id": "Brno_HWR-10018_r006",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10018_r006.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10018_r006.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "d2f6bfd5af2b7eb3da3f0bddeffee8fdfb64f2339bd1f6c2e258802eb73bcfd8",
+      "gt_sha256": "2f8cf9556925f1c234f636542e5f89130b784c8efa05028b312846240caf2330"
+    },
+    {
+      "id": "Brno_HWR-10028_r001",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10028_r001.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10028_r001.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "bdeb592abbb075259dcd104136e5ae6dabdf7e062332997a59a0503ea73f6c9e",
+      "gt_sha256": "bff5b06aa23eb4cc050df13136b123fc2bc45b58af7e9735ab3d5958b73909b8"
+    },
+    {
+      "id": "Brno_HWR-10028_r002",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10028_r002.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10028_r002.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "0d8a1f09cd7ba60bf1f4b147b4c069948ed84e9516c3289085ea03f1f77e9305",
+      "gt_sha256": "ab70abee4a66d20b2cff4b071de3ef29cadff93e391ba1687fa94d485072bd67"
+    },
+    {
+      "id": "Brno_HWR-10029_r000",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10029_r000.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10029_r000.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "939ccbce95c8a208df844bed86ff3111f30c966d01f249a012337c0ff2515f6c",
+      "gt_sha256": "da7a8d072139ec1273da7c31c8c11388da4d855d1f5de0564ba4e7b32669d0fa"
+    },
+    {
+      "id": "Brno_HWR-10029_r001",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10029_r001.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10029_r001.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "7ad01ea96c05ea4677d7bcc78b5dd51f169d94a1a26203308e75f018d51befa0",
+      "gt_sha256": "67fe0a27d7a5989617a808f15ad30bb3287ce7d115c45fdeac5ae00c327afd27"
+    },
+    {
+      "id": "Brno_HWR-10032_r003",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10032_r003.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10032_r003.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "ce5dd1c78f2c4011051688979edcf2536c66a1034163b74961e7c60be9bdd459",
+      "gt_sha256": "ad4a5deed0d69fb4b7e2ff3302e3b8f3af31e9a3b84a15c330b076c1bcc92883"
+    },
+    {
+      "id": "Brno_HWR-10032_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10032_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10032_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "7e4c27c063b45b665e0ab4f43aab9074694ae31892cde231a4f52c13518a14b9",
+      "gt_sha256": "fcf51f48c8167562429a98b5984058c0346481a8f41aae43caff8bc96f1e68d6"
+    },
+    {
+      "id": "Brno_HWR-10032_r005",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10032_r005.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10032_r005.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "752e34a70f60f7ec433e5f699a2290daca6d8f4c888c1d696543198ee5b0b0b3",
+      "gt_sha256": "f11ea849f72c8a334bbcafdfcc35a28ebbeafb0d737531f5a146c48f404015f3"
+    },
+    {
+      "id": "Brno_HWR-10032_r006",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10032_r006.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10032_r006.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "f6322546d9a619f594564913ab2983454f9ca144b457fe4aa930091983ebd1e1",
+      "gt_sha256": "5e159d9d21fac3954dd61b0b40cf27c79690b9af439be0de5833cb4ad5da7547"
+    },
+    {
+      "id": "Brno_HWR-10032_r007",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10032_r007.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10032_r007.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "d873ee014a468f8fb3b6e25f9d06d1a71204c823d6a7298c71443ed05d25b304",
+      "gt_sha256": "5aa8c5c985dd41066fa971deae25290063440a5599344ae2d3cab1596ffb2cde"
+    },
+    {
+      "id": "Brno_HWR-10032_r008",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10032_r008.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10032_r008.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "8b80e7f47bd50b3221c8d006241da1c5a97a944bb4f2dc5dc8efdfbe14c03a53",
+      "gt_sha256": "fa9cd6e3a8441bb7b92c47769bec30b967a0cc86c05626db5eeab70866037e99"
+    },
+    {
+      "id": "Brno_HWR-10032_r009",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10032_r009.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10032_r009.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "943fe6274d31378759d30422edaaa7416da6b2832c85e8b3ef77ea8bf086b8ae",
+      "gt_sha256": "1b9cd8b0fc64c33fd7f4d99906372d5a7347e86ecf05549d616e71dcd34153bf"
+    },
+    {
+      "id": "Brno_HWR-10034_r000",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10034_r000.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10034_r000.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "74f2a72e6eeea6a54449358bd9ab1fd36f3296780d779615c18a074b32cced8c",
+      "gt_sha256": "d22892067be91240bf6ca0af45e7c98f034dc05f7b122fd6f17481dbf3a599fa"
+    },
+    {
+      "id": "Brno_HWR-10034_r001",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10034_r001.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10034_r001.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "a500c061c2fba39a1d1a9b95fdf6e3543b638ceafcaab3f0c11a906e5792bf3b",
+      "gt_sha256": "254950396d473eb8e3df4cbdfc62a21cf610563f913f08575c6f475092171582"
+    },
+    {
+      "id": "Brno_HWR-10040_r000",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10040_r000.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10040_r000.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "0a78fa6a4e45dffd58922d7f9954bb4973bb19c72257f207d5203f4a60474b8c",
+      "gt_sha256": "36ba60418330435376794acf1607f989b8561a45dcd3c2b85cbb0fd813da12b4"
+    },
+    {
+      "id": "Brno_HWR-10042_r000",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10042_r000.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10042_r000.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "b8b54ed6ebe22333a76702e793825b80a11e89e105e19f7d46eb0ff32a5a9cf4",
+      "gt_sha256": "73f93b1a2906b077a6fddfb273964697503e43d1bc8980e5cdb247cf4f20b5d5"
+    },
+    {
+      "id": "Brno_HWR-10042_r002",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10042_r002.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10042_r002.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "d0b05be5523f1c650f1cfc624d3a8c2a85ddd18b9119c858b66526bdf148709c",
+      "gt_sha256": "9d88498e780465fa9f0df9d7634c81c6422003b575e5fe2fdf1851e1e9b71051"
+    },
+    {
+      "id": "Brno_HWR-10048_r003",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10048_r003.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10048_r003.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "2c8e4451f2ad48b7fe04a06396927a50d27e62367e0d1bea01cea38e63e796bb",
+      "gt_sha256": "8b337699c8935299dc6f52f287855f42ab4a3663c5b845fa129e73465683511c"
+    },
+    {
+      "id": "Brno_HWR-10048_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10048_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10048_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "e838cda74943e04c5cbd34e2ceca129c2342a86c524ffe51cf6955b83c3b5c2b",
+      "gt_sha256": "da12bfa8f58a78742537fb308abe64587f3eeffcf9239ab09e41ed833ca77112"
+    },
+    {
+      "id": "Brno_HWR-10048_r005",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10048_r005.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10048_r005.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "e9a708a879528c1d1c8840edb06bfae442b0c9816f6ea7b98bb90fd17e6143b5",
+      "gt_sha256": "8b1b2d5c2f802edb7406ebc9ad66cdf88c1ad4c3d7bca42785119995ece617e3"
+    },
+    {
+      "id": "Brno_HWR-10048_r006",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10048_r006.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10048_r006.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "b8cae1ae5300a129fd2eda1827d0306b33c2538b4d1ad9b983542a440a0db4af",
+      "gt_sha256": "d6828f6174023ddae196ebd424f33142090305e4cd1bf33071bdd20bfc4090ae"
+    },
+    {
+      "id": "Brno_HWR-10048_r007",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10048_r007.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10048_r007.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "2bd3b925a3b9129b21def114c91000a29f9eda9d0156af5cb6ac60e06c1b2f93",
+      "gt_sha256": "a1258dcb86c8fdcd2bfb898ddfe73f04bcd95bd65be4fb8fcc6343a4fca0bfbb"
+    },
+    {
+      "id": "Brno_HWR-10057_r002",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10057_r002.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10057_r002.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "dbdc6f8ba5a32b68ef44f77913ec0bbb8e3107e38811c1fa27147f0d89588e5b",
+      "gt_sha256": "7a39f851fb0a434a69b7993328a8ed4222e192dd25eb3c6584393843b707c48e"
+    },
+    {
+      "id": "Brno_HWR-10057_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10057_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10057_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "0f26edef5ad569c259bd377eab4ba424e41e35bef460640b8b610a09740cb1c2",
+      "gt_sha256": "459035887f2f32a979553973094e91eb97067f812372d95758c5b2d138d28597"
+    },
+    {
+      "id": "Brno_HWR-10057_r005",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10057_r005.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10057_r005.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "45c27dd0c331b5e089d451624ef959012f87d3aab0a324509bfa5a42143ea93f",
+      "gt_sha256": "27c051d28fa0ca58949bec020a9ca6ef009f1fe9b1cc1850eb8e74913682e23b"
+    },
+    {
+      "id": "Brno_HWR-10057_r006",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10057_r006.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10057_r006.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "d9049c13a3581bf6a0fc4bb2d62dd45c7de5670f15437b09c829e47fa6ea92e6",
+      "gt_sha256": "7b6581956c146dcaf1778868d4ae3e7f61c9258015aa086163d862b57f683441"
+    },
+    {
+      "id": "Brno_HWR-10061_r001",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10061_r001.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10061_r001.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "85d306a43b4da6e49ac617e1a2b03e24368fb9a53ab20240cbc2653adf153d98",
+      "gt_sha256": "b82ea1adf56f9d61e91c53b9b3be910450107c0c80d9fe3098b5462d962ade70"
+    },
+    {
+      "id": "Brno_HWR-10061_r002",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10061_r002.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10061_r002.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "d6c7b28fd920096a57e07e8d44a2a516f0ed5320ae7ee6c43aef450d040093bd",
+      "gt_sha256": "3007d84a2ad159851871b05ef9c267b1c808c5fd71efb76855a3f92295b00209"
+    },
+    {
+      "id": "Brno_HWR-10064_r000",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10064_r000.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10064_r000.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "fd115c2ab725069270c2fca268eeeb30616cdaee1a9d866a9490ee12098d9879",
+      "gt_sha256": "15e8222d8fa66550c824a73611299b9118dbcc1e17cf9f34d64c1a514a6c927a"
+    },
+    {
+      "id": "Brno_HWR-10067_r001",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10067_r001.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10067_r001.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "64748acdded34d8eea23d06fbc109669aac05ab4a24e7add23a3aa3e75acc027",
+      "gt_sha256": "76656b835e03cfe9de9a08cececbaf5d86855fa5789c02c6e27833a575396ea6"
+    },
+    {
+      "id": "Brno_HWR-10067_r002",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10067_r002.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10067_r002.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "e9b5a59e7edb4e4517dedbfb612f3f97375c5575cd48487a96ff2982549b0033",
+      "gt_sha256": "51672de08b156c7a494c95795a5d9a2efec19f7533c18a06da03aa1f3f12384f"
+    },
+    {
+      "id": "Brno_HWR-10073_r000",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10073_r000.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10073_r000.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "905026649a343d22a1bf0bf8b10ad368d321e4c8a94e87df191e49b8eaaa38da",
+      "gt_sha256": "0fd38c517dee7dd44fe3be0dafc02057829942b3d94c4da5f86d4a80dd59c4e1"
+    },
+    {
+      "id": "Brno_HWR-10097_r001",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10097_r001.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10097_r001.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "0d548d0092f1e06f255be76d6c7f559d6a54cbb67a7ebce426fc11ea250bb4af",
+      "gt_sha256": "fcbc8345e645762428ddbf8483c39c6418551cb856f964eeec052a83c0f2e8a1"
+    },
+    {
+      "id": "Brno_HWR-10100_r000",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10100_r000.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10100_r000.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "1ecf6678f6836c60c06e6fdce3d9530c242026358017cdbc6e58341a11426955",
+      "gt_sha256": "a8be4bddfc77cf3f98342741040e177c7d14b36586e3b1b28e795c68a7431029"
+    },
+    {
+      "id": "Brno_HWR-10116_r006",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10116_r006.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10116_r006.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "d19858c2c1af3c9c9922be319f587083cd91d9924406589ab6454ff8039de793",
+      "gt_sha256": "64607fb9532d5de401538115505fee8381fb1c2efb6bf68ed6e4f3de1c4cf9ac"
+    },
+    {
+      "id": "Brno_HWR-10116_r007",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10116_r007.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10116_r007.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "4204f613009dc9c2450c04986323a356a0903261992343f31fe3d8c8df4679fc",
+      "gt_sha256": "4867799ce61cfa415f8aafe2c05e54e0d0f55208e368b16c7ab529e4afe9f44b"
+    },
+    {
+      "id": "Brno_HWR-10116_r008",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10116_r008.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10116_r008.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "4b806bafd2099467dc97ea1825caa9243469cd37a467fed94a86ac4e4f682d0f",
+      "gt_sha256": "1aa2af542bbc60295ff9bb16e3de6686e20afaf7d50ed6ab10e7e169d1832c2a"
+    },
+    {
+      "id": "Brno_HWR-10116_r009",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10116_r009.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10116_r009.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "90470d705f95716364db9b44e42268b078b73d646e91d600860d4911304bdd2f",
+      "gt_sha256": "13841919fa6da4bf9360d6b9a91a566bb09d9dd8edfa8e97d13022f280244545"
+    },
+    {
+      "id": "Brno_HWR-10116_r010",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10116_r010.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10116_r010.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "f1db80f6b24ddd489d32753625d46c0f9e96a8b624fae9bfdc53492124ea471e",
+      "gt_sha256": "f5de0e1e1818e8957dc38b78fa6458362958da252a6d7f0745e88ca34546ad98"
+    },
+    {
+      "id": "Brno_HWR-10116_r011",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10116_r011.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10116_r011.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "131162932c11e9a1685031139c374d59fdde6b5de77f8a4c38411cf5916be944",
+      "gt_sha256": "c3472e323a0b74e7c738824e968b12020ee1cb2ea3df20ea2927f395be61f072"
+    },
+    {
+      "id": "Brno_HWR-10116_r013",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10116_r013.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10116_r013.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "11f2ad18319c7a2b4f213e41a42d488d3cf250b33758339eeffa3a050c964d30",
+      "gt_sha256": "46d17c0c0438c2e0a7532fd18a074a3f3ce21834957e0a559095ac8b1e305d96"
+    },
+    {
+      "id": "Brno_HWR-10116_r014",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10116_r014.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10116_r014.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "b5349a6400e965f942933e6b9934965746043c84d7e2659eabea3a6ce2c88076",
+      "gt_sha256": "28b3761daa8718cc5f7e8d4ccdad155502f0dd712505ed094957378183b4e397"
+    },
+    {
+      "id": "Brno_HWR-10122_r003",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10122_r003.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10122_r003.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "2d8f0d94b02458786c55f05309b66c0ecbab8307e769ecbbdf7de4231e8a25ec",
+      "gt_sha256": "f88fb07cd70655c9310f4be04aa6422193ca73aa1c50ccbb5980af0d364aed77"
+    },
+    {
+      "id": "Brno_HWR-10122_r005",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10122_r005.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10122_r005.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "f5a78454cacbc5a5232a6b0e9c541b57079891321f8251d9d01d5e52e1f12807",
+      "gt_sha256": "6a726aee8f57a2aa3a9eb95f873ed6e322942e31ed7e468cdfd0b448257a33e6"
+    },
+    {
+      "id": "Brno_HWR-10122_r006",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10122_r006.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10122_r006.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "24dadd9b74c997d3a7910c162ac178ecd3e0cd173805725a2a2b1d3939c781f8",
+      "gt_sha256": "960eef5751a46d5dfcd0d83ea43ac772c9ca8ac861f644d66a77f911a4420845"
+    },
+    {
+      "id": "Brno_HWR-10122_r008",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10122_r008.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10122_r008.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "bc59886b92377e7a39904ca66f609215c2a2592ad2de6187069abdbbe9bf2b62",
+      "gt_sha256": "df9ae98583ad4c8171720dbdb336d6adcade620a730fd7732813ae41ea635a83"
+    },
+    {
+      "id": "Brno_HWR-10127_r003",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10127_r003.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10127_r003.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "5d273d663e1c53e5c77a90b3d744015aad546d956ab93c9bd63a6d5826ae8407",
+      "gt_sha256": "638348aca8cb5a2877247b25d3030fb6e6800e155c85e13436f6809867426ba9"
+    },
+    {
+      "id": "Brno_HWR-10127_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10127_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10127_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "9b3165e8161c87783afdb3e0fe8d9f14dd09bfbfd2d68597886eecf7aca1a628",
+      "gt_sha256": "8b1d5df913ae5116e191a998870d1ffe0d919654ac8c1094406946ea242e3527"
+    },
+    {
+      "id": "Brno_HWR-10127_r005",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10127_r005.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10127_r005.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "84bf0cefe322a4c28fffbd0aaeff53339e3497b6225357935e4dc3ec86369ccc",
+      "gt_sha256": "5edef6ada6934b81b943a1cccc110b93c45a90722789f323cd1b7ddac81a8352"
+    },
+    {
+      "id": "Brno_HWR-10130_r000",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10130_r000.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10130_r000.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "8e724e4b6920c21d9e665289f0aa0b494049d24f8954e2e3feb7e44e0cca3e16",
+      "gt_sha256": "d3a8982b17ce6ecec6139a3bde9354872a818583cd7aca27cff516a10c244463"
+    },
+    {
+      "id": "Brno_HWR-10139_r003",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10139_r003.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10139_r003.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "515aac9905de1e2f124dfc8dfa15813cd54b8fb02f8a47bd0c0edb6860f32e17",
+      "gt_sha256": "86b71e7b3e60897905db6707b7bdedc6200b6027279ad388a634415a2b966f52"
+    },
+    {
+      "id": "Brno_HWR-10139_r005",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10139_r005.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10139_r005.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "bea75d108d33f211774b19a1b657e8fab7045510ab59128cfa17d1ff64ebe440",
+      "gt_sha256": "56fee1bdb619c9e5fc7d739ea8daa589fcd08b875f2789a8349719542dd03ad6"
+    },
+    {
+      "id": "Brno_HWR-10140_r000",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10140_r000.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10140_r000.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "440a7b2bd9a34d5fcf7ff530a0c73cd51825e33775e1c3c50fcac90c685fe497",
+      "gt_sha256": "a981909e47758bc977856cfcba7892f7ad6fa79c4d9e7557b9088b96caf68651"
+    },
+    {
+      "id": "Brno_HWR-10140_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10140_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10140_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "8d8055613da091566eac5f96b1c2443336d11e61529da16cfb8530376b14a4ca",
+      "gt_sha256": "f47adc14d48a98458b1179b3f36b6d353340fdc00ac016d2d9f88a0c31cb9e71"
+    },
+    {
+      "id": "Brno_HWR-10141_r001",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10141_r001.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10141_r001.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "8b2c9c0b55bef86d4e3a0dfb1c1b6541e6f2c3ab34d0bbaf498c4a4e46044d3b",
+      "gt_sha256": "b134422d102cf5721a397c99bca4035ab97e44a06a3b2b47466b71103c416a03"
+    },
+    {
+      "id": "Brno_HWR-10141_r002",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10141_r002.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10141_r002.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "116d3016029c83c68df25f2efa237b8305e3701d789ce35b9f828f4da05b79c6",
+      "gt_sha256": "b6193e3b817e372b3771a50ae1ac1e13cf7f212d741b4524e4855d76c5ce4b4f"
+    },
+    {
+      "id": "Brno_HWR-10147_r003",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10147_r003.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10147_r003.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "5e674d1bdcff18b58f55d1322ad44580cccd2e10324d70329a7d1db28e396767",
+      "gt_sha256": "4aa257de1d727486d1afd47a77495107a358376ad9d064fd05ce6e644cc7644d"
+    },
+    {
+      "id": "Brno_HWR-10147_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10147_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10147_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "27b95a1d0e8e823501cdd9e03f4156e70946124d6921e9841d4fbef9106ef54a",
+      "gt_sha256": "c959abc9208a79763126b6ac42a814d42f9ca3c250890bee5983ae789b084ad7"
+    },
+    {
+      "id": "Brno_HWR-10147_r005",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10147_r005.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10147_r005.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "acfdd1d116d8ab3ba122095ff074a1d58126f2c74bcd7b0192ceacf06c46bb09",
+      "gt_sha256": "4c5a32df6a44e9a4c61f5eccae5f79a81eae06ea943adc91ebb91b61511ba739"
+    },
+    {
+      "id": "Brno_HWR-10147_r006",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10147_r006.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10147_r006.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "0623a0fb92fe616212686c8ca571ae61f8cd70b2903463c095f44a4851566573",
+      "gt_sha256": "1b2848df6fe6de16a1cf9f0e44789d29ea66b3b1fc018e03b45278eb6fd327a6"
+    },
+    {
+      "id": "Brno_HWR-10147_r007",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10147_r007.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10147_r007.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "67cdef6ea7551c900bdb82131a7ab068ddbede55d93f7e7a64139ca630684ceb",
+      "gt_sha256": "5aed95ab87a2026d0e4e807a3e4cedfc8f7707bb10caf4c814d80d93374cabec"
+    },
+    {
+      "id": "Brno_HWR-10147_r008",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10147_r008.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10147_r008.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "bca60d7e009012cec4658cfd289beb384f27540538cee8d13f981bb1874576fa",
+      "gt_sha256": "445d65084c7d30a94bbe787f10e61b4661c8a4ae8ec4d5f12ba249220ecf1123"
+    },
+    {
+      "id": "Brno_HWR-10148_r002",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10148_r002.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10148_r002.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "7263344ae9eb4601fb1689fbc7f71f03db4439e8edb2e557e3b1a503547f5bac",
+      "gt_sha256": "c10ff65cd61bb6de6d142101999216701718708e6c734b03ec10721a1843ec68"
+    },
+    {
+      "id": "Brno_HWR-10148_r003",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10148_r003.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10148_r003.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "f4fe2b35c88c7a73ae28396024301db9bcc0a93a9fb8b600a94020b2b4c5680b",
+      "gt_sha256": "ac1b0ff93b22bd70a28a3959e490e1bb5896c7aa86727096130ff1b08b6770d9"
+    },
+    {
+      "id": "Brno_HWR-10148_r006",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10148_r006.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10148_r006.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "6486d70448548b1bbbe0df671c597f834ba0289a76d8aadc3107130f64bac026",
+      "gt_sha256": "fb8b864056eabcb35269fcaee52cd7de273b473f4b242da5ac2af6798becd6d4"
+    },
+    {
+      "id": "Brno_HWR-10148_r007",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10148_r007.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10148_r007.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "961f9ee4b17f2d3a98c5738c76164bd19b544df5147d78e11f3a8a09f1a26724",
+      "gt_sha256": "b6931ebe953c0e523c7e9c47d27cb5f08622cdf0f6ca9c811b29ccf07863f7c0"
+    },
+    {
+      "id": "Brno_HWR-10149_r001",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10149_r001.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10149_r001.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "16fd5656b96d02b73e2f5153a77dc8ea299cba6e1381655fccfee122ada7788f",
+      "gt_sha256": "882e1074ac6d9ffbb01e13e87eb72f67cc088f5e04e9bcb19e7842efe6240ac6"
+    },
+    {
+      "id": "Brno_HWR-10149_r002",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10149_r002.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10149_r002.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "a96648944ada4d7702e690c7d587e131a2c5bf9c6ee8817d4d52fe84da62234c",
+      "gt_sha256": "73f3139dc1443a3333e642dc6b49707cc0c8db5f6889c8cc93e306ab49f97891"
+    },
+    {
+      "id": "Brno_HWR-10149_r003",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10149_r003.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10149_r003.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "6e73426df42e04ae2191d25d0194332f825331f2486d2bb018802964544bb463",
+      "gt_sha256": "d46fe629bbd87a02f98278b6c1e0943ea86afe5db7757b3cd79f61a146cdb72e"
+    },
+    {
+      "id": "Brno_HWR-10149_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10149_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10149_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "fde58f010748bd38867236c2a1d20b4bd2a251983b03f501a6f87d27aa62c2da",
+      "gt_sha256": "726cce932b96556299bec88d8f1acab8ccfa2eff654816ca4cbfba67d8da765a"
+    },
+    {
+      "id": "Brno_HWR-10149_r005",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10149_r005.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10149_r005.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "ed1dc73fcf4cbb5c5608a7f8c7c446bfbea2bdad750fbe53745d9041d4039c94",
+      "gt_sha256": "0284e96e2ad86b7271d829664dc6af3177c009ff0dc6ff4c5989d8dc621d56ef"
+    },
+    {
+      "id": "Brno_HWR-10149_r006",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10149_r006.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10149_r006.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "a79ae98f2d71e810ed8d7fcd9cb94e5d9109b3a75c7875ef5bc54cfda022dbe3",
+      "gt_sha256": "709923593b65b261ceec4465486deb703ee239a9f7d32cbd0d4e259dd625d31c"
+    },
+    {
+      "id": "Brno_HWR-10149_r007",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10149_r007.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10149_r007.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "503bd842d9e86362800dbfc374a53e4af8adcc0ebc1762493e3199c45edccabd",
+      "gt_sha256": "5c7d8256706b7ef251107e327a6a31dd8cdbaaffc6cf895e3d24ec5a5a847402"
+    },
+    {
+      "id": "Brno_HWR-10149_r008",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10149_r008.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10149_r008.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "5d270d13bbf687ace5421e526c7d3c98d6b7e652f399e51c2bed1e9265bd3c58",
+      "gt_sha256": "61ee7a5c7664518545648b624227680ae16e358608d12de7488462068bb0805c"
+    },
+    {
+      "id": "Brno_HWR-10150_r001",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10150_r001.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10150_r001.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "3efa46d705297e535754b36aebd541895b53db916d220c5a8e97d0cb934e8596",
+      "gt_sha256": "e241ac64a2a92773c3a3589f0778863338f20acc252d0bac7597ab9e57e4733f"
+    },
+    {
+      "id": "Brno_HWR-10150_r002",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10150_r002.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10150_r002.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "5eca3e487bb4ed8b774ba1f2294b8b8edde17728bcba0b72d8b979cb7ff699da",
+      "gt_sha256": "a8e5a7648e4fd014ab74a6208cbe00cca333c47794e0a346c27dee71eab0a792"
+    },
+    {
+      "id": "Brno_HWR-10150_r003",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10150_r003.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10150_r003.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "e753bd8d8686c50bb6ff7407a0217d690f39ca441ecf6a71ca3569d51289409e",
+      "gt_sha256": "3c0a05e5071f80b45ee699568f3f22a781d60c4a7c5a0afbcf8daaed85c5e634"
+    },
+    {
+      "id": "Brno_HWR-10150_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10150_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10150_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "26e4b5752201d5c27de851a8437ea3e2346de20461c25d1fac92265ac570da48",
+      "gt_sha256": "4bc8b91064d320ab33c00a85202cd45a079524e8ebe79f1cf3a9ad7d94c47bc1"
+    },
+    {
+      "id": "Brno_HWR-10150_r005",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10150_r005.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10150_r005.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "9a934ec8e2394b1c451f0e8cd240815f892695a9a8d559e93eec0b384254ef48",
+      "gt_sha256": "4d6e5684e34bd99b283465724b10688262c78649de1c518528d0987ad3279b2e"
+    },
+    {
+      "id": "Brno_HWR-10150_r006",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10150_r006.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10150_r006.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "344541b81705011ed3d2c52595862aab3636b8098b1c090fa2895da4b1506b09",
+      "gt_sha256": "35a604c84e4ad3bdff958c0e476c1b83e89e6e1ea0f9d6c1f7115c348639e3b0"
+    },
+    {
+      "id": "Brno_HWR-10150_r008",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10150_r008.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10150_r008.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "72db21a9113ac26899990e3587c4e5807f501245ec90195702089d36258d9984",
+      "gt_sha256": "0f0da1e53e1881770cf2765f2e22dc3163459a5b0af50f82affed167fa3b019b"
+    },
+    {
+      "id": "Brno_HWR-10150_r009",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10150_r009.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10150_r009.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "280542302df1ccf668b5dd6e5bfaacd350dee390f37292e3910fa23407c4defa",
+      "gt_sha256": "2e065050f123d20f49d728ae633af072407a8490d41fb5cf8187d230e43dd443"
+    },
+    {
+      "id": "Brno_HWR-10150_r010",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10150_r010.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10150_r010.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "11c61875f568b55a61f69b46f5815376561e23fa71e9acc6a6da50d77f58c347",
+      "gt_sha256": "2fea3e48e0dadaac4faae59c3bdfd4fbffb419ff986fb86d2fb4118ed2bbd01b"
+    },
+    {
+      "id": "Brno_HWR-10153_r000",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10153_r000.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10153_r000.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "66c34ccdfc9ea66a20c990384dfffe052bbae807019832d814c784d4f88aa5d5",
+      "gt_sha256": "06a6c5a5b2e20a608ee7d4a195fdd2be28b4754ac07d4720e44158f23319f435"
+    },
+    {
+      "id": "Brno_HWR-10156_r001",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10156_r001.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10156_r001.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "1c4e92b3eb238e5555427952b9811d32cf3a59f0f2096788ea6561215b7172d2",
+      "gt_sha256": "2a4323037c0ef7c0d98d00dbc51405e49633226eae5f8e08454c274a760f8e13"
+    },
+    {
+      "id": "Brno_HWR-10162_r003",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10162_r003.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10162_r003.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "372fbdb242dd478427de8a5d18d1f882dd90f0b749400a1774e5da3196960930",
+      "gt_sha256": "87c723d0112194a7e5d5b10196482d9b039378ac9e3e5983b6b9f3d1254bf055"
+    },
+    {
+      "id": "Brno_HWR-10162_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10162_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10162_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "641e6ae6d08cd76955930146d029c650eaea32ed0f25f3a17977a6dc9cd81e66",
+      "gt_sha256": "7963568b31fb7224233508d6f09f8bccecc7c5bbac4343b88adf6d0d9539d693"
+    },
+    {
+      "id": "Brno_HWR-10162_r005",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10162_r005.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10162_r005.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "4be228a3c8fd55db42b018a5c7fd50c6b63f1846706b3b8c4e24bec28821b6ba",
+      "gt_sha256": "66c18af10552a47031a5d8b7d9138039ec28549d1745c38947cc7b4abe63303a"
+    },
+    {
+      "id": "Brno_HWR-10163_r000",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10163_r000.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10163_r000.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "51ad88682cf3a0c19b557293b9dc4579dbca2541b9f352e13fff7f7284220eff",
+      "gt_sha256": "c7b9aa3a126473f455594b9a56a58fc525b825aa89dd6c1a5ca399e3cc55d72c"
+    },
+    {
+      "id": "Brno_HWR-10163_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10163_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10163_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "9c2934d38c28fa9727710b18a5e793c2f8e48c77eec3289f31906642cf2355b8",
+      "gt_sha256": "4d8b4b7774dd8d3a29833abe9dc5f5b4c40c047e205c00571ca081029d6d2e59"
+    },
+    {
+      "id": "Brno_HWR-10163_r005",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10163_r005.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10163_r005.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "099e90abca084c7fc022a8e4ce1c521c55dd1669f3481c1c41e71f66c891881b",
+      "gt_sha256": "47e3ef8fc7c7ae931d39a76662ec0a88a5284ece61a3cf75f675263d5ec946ca"
+    },
+    {
+      "id": "Brno_HWR-10163_r006",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10163_r006.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10163_r006.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "11dfe39447db85e2d044ae3385ed1af32c1865c3a3650240a79ad9f53f8ae434",
+      "gt_sha256": "56eec44ae47568a6426b330fca0e24a6247f5fd5dfe95007b26ca5aa3bd5bbf2"
+    },
+    {
+      "id": "Brno_HWR-10165_r001",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10165_r001.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10165_r001.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "a0831a6c971fac8af417d0c76127ad83f9bc274f19abc0e1a73e468331170f2b",
+      "gt_sha256": "10937202fea8fc7ae6e84b2dcbb8761a35b0212df312407c935121b60278bea8"
+    },
+    {
+      "id": "Brno_HWR-10165_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10165_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10165_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "c73ae125fdcaf971841394b54ee9e3ad4dba6717525bb22b5e3d1f2c866fc542",
+      "gt_sha256": "09636be80e58c1384741730681227ee641ccb616cf8c9a5d5b00f493c14b0e5d"
+    },
+    {
+      "id": "Brno_HWR-10165_r005",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10165_r005.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10165_r005.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "45a639920fb41e446c31f0b0c048c3ed4232f5e441ab0113195acaa1ff01974c",
+      "gt_sha256": "c7250f7d2d17b22528a7cdf5e1398dd13a2a50beedba2422a3524599ea86b3d6"
+    },
+    {
+      "id": "Brno_HWR-10165_r006",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10165_r006.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10165_r006.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "0a5cc7e13812b1d8f0b78d36722279796afe91a57a5910b4b99166990aa0bfbe",
+      "gt_sha256": "fe88081e8f88e3600d82f3589179cdb9425b73cfc9d37d56a70598e6e0f5e44f"
+    },
+    {
+      "id": "Brno_HWR-10165_r008",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10165_r008.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10165_r008.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "e9c12a6e1c61f63ca97dc7d658e6d082abd8172dc31b31f356a189a6d92ea4c2",
+      "gt_sha256": "b36e45aafb2bd292e6349dbd267817c336ab4747e2c6b394155a9c981ef9c31f"
+    },
+    {
+      "id": "Brno_HWR-10165_r009",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10165_r009.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10165_r009.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "f20f8dde00a61cd1b5b50241efc392ce53c07d8a1422331d5370497c38f28840",
+      "gt_sha256": "492276e8f45019b182ba00063a9aa359c86fc63ff929e58a3b2a9892c77df632"
+    },
+    {
+      "id": "Brno_HWR-10167_r001",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10167_r001.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-10167_r001.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "27778f6bd76071cd29ff34e55532ad8187289f4b7bf7463dddd1206ed23d4e2d",
+      "gt_sha256": "96d99a0231c52a93ea432aa1d1ea04ec454dd45726936ccf6deb0283a97e4df8"
+    },
+    {
+      "id": "Brno_HWR-mfq201_0000000396_r003",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-mfq201_0000000396_r003.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-mfq201_0000000396_r003.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "75b777dd19089090ff0461f7e955bd4f5be189e31a7cc1c2179679f5886201e1",
+      "gt_sha256": "044f43b92298216d929836e3172735763b69c1fb6a3a156fa0ffd1ad8d193b60"
+    },
+    {
+      "id": "Brno_HWR-mfq201_0000000396_r004",
+      "image": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-mfq201_0000000396_r004.jpg",
+      "gt": "../dev_data/brno_hwr_paragraph/test/Brno_HWR-mfq201_0000000396_r004.xml",
+      "unit": "paragraph",
+      "doc_type": "handwritten",
+      "language": [
+        "ces"
+      ],
+      "split": "test",
+      "image_sha256": "da4a360e5a448559f3986ecae821c6c4411b456c7a347f31b883bb32782d987c",
+      "gt_sha256": "c3cc1294a3ac8b5350797ba40b97009038ca05769ed35ca92fd09202853279f4"
+    }
+  ]
+}
