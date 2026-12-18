@@ -42,17 +42,36 @@ COHORT = {
     "gpt-6-luna": ("openai/gpt-6-luna", "openai", "OpenAI", 0, 1),
     "claude-haiku-5.5": ("anthropic/claude-haiku-5.5", "anthropic", "Anthropic", 0, 0),
 }
-PRESET_FILES = {
-    "openrouter-gemini-3.8-flash-literal": ENGINE_DIR / "engine.toml",
-    "openrouter-gemini-3.8-flash-layout": ENGINE_DIR / "presets" / "layout.toml",
-    "openrouter-gemini-3.8-flash-literal-original": (
-        ENGINE_DIR / "presets" / "literal-original.toml"
-    ),
-} | {
-    f"openrouter-{slug}-{prompt}": ENGINE_DIR / "presets" / f"{slug}-{prompt}.toml"
-    for slug in list(COHORT)[1:]
-    for prompt in ("literal", "layout")
+# The handwriting candidates (#143), with the literal prompt only.
+HANDWRITING = {
+    "gemini-4-carbon": ("google/gemini-4-carbon", "google-vertex", "Google", 1, 1),
+    "gemini-4-argon": ("google/gemini-4-argon", "google-vertex", "Google", 1, 1),
+    "gemini-4-hydrogen": ("google/gemini-4-hydrogen", "google-vertex", "Google", 1, 1),
+    "gpt-6.2-astra": ("openai/gpt-6.2-astra", "openai", "OpenAI", 0, 1),
+    "gpt-6.2-sol": ("openai/gpt-6.2-sol", "openai", "OpenAI", 0, 1),
+    "claude-opus-5.5": ("anthropic/claude-opus-5.5", "anthropic", "Anthropic", 0, 0),
+    "muse-wonder": ("meta/muse-wonder", "meta", "Meta", 1, 0),
+    "kimi-k3": ("moonshotai/kimi-k3", "moonshotai", "Moonshot AI", 1, 0),
+    "qwen3.8-27b": ("qwen/qwen3.8-27b", "alibaba", "Alibaba", 1, 1),
 }
+PRESET_FILES = (
+    {
+        "openrouter-gemini-3.8-flash-literal": ENGINE_DIR / "engine.toml",
+        "openrouter-gemini-3.8-flash-layout": ENGINE_DIR / "presets" / "layout.toml",
+        "openrouter-gemini-3.8-flash-literal-original": (
+            ENGINE_DIR / "presets" / "literal-original.toml"
+        ),
+    }
+    | {
+        f"openrouter-{slug}-{prompt}": ENGINE_DIR / "presets" / f"{slug}-{prompt}.toml"
+        for slug in list(COHORT)[1:]
+        for prompt in ("literal", "layout")
+    }
+    | {
+        f"openrouter-{slug}-literal": ENGINE_DIR / "presets" / f"{slug}-literal.toml"
+        for slug in HANDWRITING
+    }
+)
 PRESETS = {n: tomllib.loads(f.read_text(encoding="utf-8")) for n, f in PRESET_FILES.items()}
 CONFIG = PRESETS["openrouter-gemini-3.8-flash-literal"]
 RESPONSE = json.loads((FIXTURES / "response.json").read_text(encoding="utf-8"))
@@ -61,7 +80,9 @@ MODEL = "google/gemini-3.8-flash"
 
 def cohort_entry(name):
     """The preset's cohort entry: model, provider, provider name, temperature and seed sent."""
-    return next(v for slug, v in COHORT.items() if name.startswith(f"openrouter-{slug}-"))
+    return next(
+        v for slug, v in (COHORT | HANDWRITING).items() if name.startswith(f"openrouter-{slug}-")
+    )
 
 
 _spec = importlib.util.spec_from_file_location("openrouter_engine", ADAPTER_PATH)
@@ -194,7 +215,7 @@ def test_presets_differ_only_in_prompt_or_image_detail():
         }
 
 
-@pytest.mark.parametrize("name", [n for n in PRESETS if not n.startswith("openrouter-gemini")])
+@pytest.mark.parametrize("name", [n for n in PRESETS if not n.startswith("openrouter-gemini-3.8")])
 def test_cohort_presets_share_the_gemini_prompts_and_settings(name):
     """Each further model has the literal and layout prompts and settings of the Gemini presets;
     only the model, the provider, and temperature and seed where the provider refuses them,

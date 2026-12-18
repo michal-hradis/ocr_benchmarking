@@ -14,6 +14,15 @@
 | `openrouter-claude-sonnet-5.5-literal`, `-layout` | `presets/claude-sonnet-5.5-*.toml` | `anthropic/claude-sonnet-5.5` | `anthropic` | As above |
 | `openrouter-gpt-6-luna-literal`, `-layout` | `presets/gpt-6-luna-*.toml` | `openai/gpt-6-luna` | `openai` | As above; low-cost |
 | `openrouter-claude-haiku-5.5-literal`, `-layout` | `presets/claude-haiku-5.5-*.toml` | `anthropic/claude-haiku-5.5` | `anthropic` | As above; low-cost |
+| `openrouter-gemini-4-carbon-literal` | `presets/gemini-4-carbon-literal.toml` | `google/gemini-4-carbon` | `google-vertex` | Literal prompt only; as above |
+| `openrouter-gemini-4-argon-literal` | `presets/gemini-4-argon-literal.toml` | `google/gemini-4-argon` | `google-vertex` | Literal prompt only; as above |
+| `openrouter-gemini-4-hydrogen-literal` | `presets/gemini-4-hydrogen-literal.toml` | `google/gemini-4-hydrogen` | `google-vertex` | Literal prompt only; as above |
+| `openrouter-gpt-6.2-astra-literal` | `presets/gpt-6.2-astra-literal.toml` | `openai/gpt-6.2-astra` | `openai` | Literal prompt only; as above |
+| `openrouter-gpt-6.2-sol-literal` | `presets/gpt-6.2-sol-literal.toml` | `openai/gpt-6.2-sol` | `openai` | Literal prompt only; as above |
+| `openrouter-claude-opus-5.5-literal` | `presets/claude-opus-5.5-literal.toml` | `anthropic/claude-opus-5.5` | `anthropic` | Literal prompt only; as above |
+| `openrouter-muse-wonder-literal` | `presets/muse-wonder-literal.toml` | `meta/muse-wonder` | `meta` | Literal prompt only; as above |
+| `openrouter-kimi-k3-literal` | `presets/kimi-k3-literal.toml` | `moonshotai/kimi-k3` | `moonshotai` | Literal prompt only; as above |
+| `openrouter-qwen3.8-27b-literal` | `presets/qwen3.8-27b-literal.toml` | `qwen/qwen3.8-27b` | `alibaba` | Literal prompt only; as above |
 
 The three Gemini presets share every setting except the prompt or the image detail ([#58](https://github.com/michal-hradis/ocr_benchmarking/issues/58)). The model cohort of [#59](https://github.com/michal-hradis/ocr_benchmarking/issues/59) adds one current model each of the Qwen, OpenAI and Claude families and two low-cost models, each with the literal and the layout-aware prompt. Their presets have the Gemini presets' prompts and settings; only the model, the provider, and `temperature` and `seed` where the provider refuses them, differ (see *Model cohort* below).
 
@@ -53,6 +62,26 @@ One current model each of the Qwen, OpenAI and Claude families, chosen with the 
 - **Pinned provider.** Each model's own vendor, with no fallbacks and `data_collection: "deny"`. Every dev-01 response came from that provider and named the pinned model.
 - **Image resolution.** Each provider scales the image itself. OpenAI's default kept far more of the large newspaper pages (21,754 and 30,835 prompt tokens) than Anthropic's (about 4,900) or Alibaba's (about 2,700).
 - **Rate limits.** Alibaba's shared pool for Qwen3.8 Flash and Anthropic's for Claude Sonnet 5.5 answered `429` at times. The adapter's retries recovered all but one page, which was retried with `ocrbench run resume --retry-failed`.
+
+## Handwriting candidates ([#143](https://github.com/michal-hradis/ocr_benchmarking/issues/143))
+
+Nine further models, chosen from OpenRouter's model list on 2026-12-14 for English, Czech and Slovak handwriting. Every model accepts images.
+
+| Model | Provider | Price per million tokens (input / output) | Sent settings |
+| --- | --- | --- | --- |
+| `google/gemini-4-carbon` | `google-vertex` | $4 / $20 | `temperature` 0, `seed` 0 |
+| `google/gemini-4-argon` | `google-vertex` | $4 / $20 | `temperature` 0, `seed` 0 |
+| `google/gemini-4-hydrogen` | `google-vertex` | $1.5 / $7.5 | `temperature` 0, `seed` 0 |
+| `openai/gpt-6.2-astra` | `openai` | $8 / $40 | `seed` 0 |
+| `openai/gpt-6.2-sol` | `openai` | $2 / $10 | `seed` 0 |
+| `anthropic/claude-opus-5.5` | `anthropic` | $4 / $20 | none |
+| `meta/muse-wonder` | `meta` | $4 / $20 | `temperature` 0 |
+| `moonshotai/kimi-k3` | `moonshotai` | $3 / $15 | `temperature` 0 |
+| `qwen/qwen3.8-27b` | `alibaba` | $0.43 / $2.55 | `temperature` 0, `seed` 0 |
+
+- **Literal prompt only.** #143 screens all models with the same literal prompt, so these models have no layout preset. The prompt, `reasoning_effort = "minimal"`, `max_tokens`, the default image resolution, timeouts and retries are those of the other literal presets, and the same test checks them. Settings a provider refuses are left out, as for the model cohort.
+- **Gemini 4 runs on Google Vertex AI.** OpenRouter offers Gemini 4 Argon only there. Carbon and Hydrogen are also on Google AI Studio, but its `RECITATION` filter stopped them on three of the ten Slovak pages; on Vertex it stopped them on one (see the results below).
+- **Not tested yet:** Gemini 4 Neon and Claude Fable 5.2, which #143 lists as models to consider.
 
 ## Build, run and evaluate
 
@@ -209,6 +238,131 @@ Per page, CER (fCER) in %:
 - **Qwen3.8 Flash** reads most of the newspapers, with many errors, and reasons for up to about 13,800 tokens on a page; with the waits of throttled requests it is the slowest; it is the cheapest of the mid-tier models.
 - **The Glagolitic page:** the GPT and Claude models decline it in a sentence (Claude Sonnet's layout answer begins with a few Glagolitic letters), and Qwen answers in Armenian or Georgian letters. None gives the Latin transliteration of the reference.
 - **The layout prompt** helps the smaller models most (Claude Haiku 5.5: CER 68.1 to 38.6 %; GPT-6 Luna: 49.4 to 43.9 %) and changes little for the others.
+
+### Handwriting development set ([#143](https://github.com/michal-hradis/ocr_benchmarking/issues/143))
+
+On 2026-12-16, the nine handwriting candidates and the six earlier models were run once with the literal prompt on 30 handwritten pages, ten each in English, Czech and Slovak (runs `hw-<preset>`, engine image `sha256:3f433254…`, tag `2-v2`). The images and references are the same files as in [PR #144](https://github.com/michal-hradis/ocr_benchmarking/pull/144) (equal SHA-256), here with neutral page IDs. The scores use the references as delivered, the default evaluation configuration and metrics version 3 ([PR #140](https://github.com/michal-hradis/ocr_benchmarking/pull/140), commit 5d86030, not merged yet), so they compare with the local engines in PR #144. A failed page counts as empty output.
+
+**These are development-set results for screening, not a model ranking.** Micro-averaged %, sorted by the mean of the three languages' fCER:
+
+| Preset | EN fCER | EN fWER | CS fCER | CS fWER | SK fCER | SK fWER | Mean fCER | Not success |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| `gpt-6.2-sol-literal` | 0.79 | 3.75 | 3.14 | 12.46 | 5.07 | 20.48 | 3.00 |  |
+| `gpt-6.2-astra-literal` | 0.80 | 4.01 | 3.79 | 12.63 | 5.96 | 22.49 | 3.52 |  |
+| `muse-wonder-literal` | 0.97 | 4.73 | 3.21 | 12.54 | 6.59 | 22.66 | 3.59 |  |
+| `gpt-6.1-terra-literal` | 1.03 | 5.26 | 3.30 | 12.46 | 6.52 | 24.67 | 3.62 |  |
+| `gemini-3.8-flash-literal` ¹ | 1.18 | 4.99 | 4.01 | 13.88 | 5.77 | 23.75 | 3.65 |  |
+| `claude-opus-5.5-literal` | 1.13 | 4.80 | 3.93 | 13.04 | 6.18 | 26.10 | 3.75 |  |
+| `gemini-4-hydrogen-literal` | 0.94 | 4.60 | 2.71 | 11.71 | 8.99 | 24.09 | 4.21 | `sk-02` blocked |
+| `gemini-4-carbon-literal` | 0.76 | 4.01 | 2.45 | 11.45 | 9.88 | 24.13 | 4.36 | `sk-02` blocked |
+| `gemini-4-argon-literal` | 0.83 | 4.47 | 2.63 | 10.54 | 9.75 | 24.21 | 4.40 | `sk-02` blocked |
+| `claude-sonnet-5.5-literal` | 1.35 | 5.52 | 5.44 | 15.80 | 7.20 | 28.66 | 4.66 |  |
+| `kimi-k3-literal` | 1.10 | 5.45 | 7.88 | 21.74 | 9.40 | 28.45 | 6.13 |  |
+| `claude-haiku-5.5-literal` | 1.88 | 6.50 | 9.31 | 24.92 | 10.73 | 33.11 | 7.31 |  |
+| `qwen3.8-flash-literal` ² | 1.34 | 5.98 | 10.59 | 26.67 | 11.12 | 34.58 | 7.68 |  |
+| `qwen3.8-27b-literal` | 1.58 | 6.70 | 14.18 | 36.37 | 16.24 | 38.94 | 10.67 |  |
+| `gpt-6-luna-literal` | 2.51 | 7.56 | 23.34 | 41.47 | 16.05 | 35.63 | 13.97 |  |
+
+¹ On `google-vertex`, without `temperature`; the registered preset uses `google-ai-studio`. ² With `reasoning_effort = "none"`: with `minimal`, the model spent all 32,768 tokens on reasoning on `cz-02` and returned no text. Both are local variants, not registered presets.
+
+For comparison, the best local presets in PR #144 have a mean fCER of 3.14 % (PERO 2022 transformer), 3.45 % (`pero-universal-2025-03-19`) and 7.90 % (`chandra-ocr2`).
+
+All 30 pages together, micro-averaged %, with time and cost. Latency is that of the successful requests; cost is what OpenRouter reported, and the price per 100 pages counts only pages that were not blocked:
+
+| Preset | CER | WER | fCER | fWER | Median latency | Engine time | Cost | $ per 100 pages |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `gpt-6.2-sol-literal` | 4.11 | 14.31 | 3.36 | 13.61 | 8.0 s | 290 s | $0.573 | 1.91 |
+| `gpt-6.2-astra-literal` | 4.45 | 15.15 | 3.93 | 14.66 | 8.3 s | 279 s | $2.293 | 7.64 |
+| `muse-wonder-literal` | 4.91 | 15.74 | 4.14 | 14.94 | 7.1 s | 257 s | $0.756 | 2.52 |
+| `gpt-6.1-terra-literal` | 4.89 | 16.68 | 4.15 | 16.02 | 11.9 s | 369 s | $0.300 | 1.00 |
+| `gemini-3.8-flash-literal` ¹ | 4.76 | 16.57 | 4.00 | 15.84 | 7.4 s | 347 s | $0.101 | 0.34 |
+| `claude-opus-5.5-literal` | 4.91 | 17.35 | 4.16 | 16.68 | 7.3 s | 249 s | $0.699 | 2.33 |
+| `gemini-4-hydrogen-literal` | 5.91 | 16.13 | 5.15 | 15.37 | 14.1 s | 407 s | $0.320 | 1.10 |
+| `gemini-4-carbon-literal` | 5.45 | 15.15 | 5.45 | 15.15 | 10.2 s | 347 s | $0.340 | 1.17 |
+| `gemini-4-argon-literal` | 5.46 | 15.11 | 5.46 | 15.11 | 8.6 s | 293 s | $0.340 | 1.17 |
+| `claude-sonnet-5.5-literal` | 5.79 | 19.45 | 5.06 | 18.74 | 6.4 s | 213 s | $0.349 | 1.16 |
+| `kimi-k3-literal` | 6.60 | 20.02 | 6.60 | 20.02 | 24.6 s | 929 s | $1.221 | 4.07 |
+| `claude-haiku-5.5-literal` | 8.16 | 23.56 | 7.79 | 23.25 | 6.1 s | 197 s | $0.019 | 0.06 |
+| `qwen3.8-flash-literal` ² | 8.82 | 24.88 | 8.11 | 24.19 | 9.3 s | 320 s | $0.014 | 0.05 |
+| `qwen3.8-27b-literal` | 11.43 | 28.72 | 11.43 | 28.72 | 18.5 s | 617 s | $0.118 | 0.39 |
+| `gpt-6-luna-literal` | 14.41 | 29.33 | 13.75 | 28.62 | 11.7 s | 359 s | $0.039 | 0.13 |
+
+Per page, CER in %, with fCER in parentheses where it differs:
+
+**English**
+
+| Preset | `en-01` | `en-02` | `en-03` | `en-04` | `en-05` | `en-06` | `en-07` | `en-08` | `en-09` | `en-10` |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| *Reference characters* | 1280 | 965 | 476 | 903 | 925 | 875 | 972 | 871 | 822 | 998 |
+| `gpt-6.2-sol` | 0.31 | 1.14 | 2.10 | 0.44 | 0.86 | 1.26 | 0.10 | 1.15 | 0.97 | 0.50 |
+| `gpt-6.2-astra` | 0.39 | 1.35 | 1.89 | 0.44 | 1.19 | 1.03 | 0.10 | 0.80 | 1.09 | 0.50 |
+| `muse-wonder` | 0.39 | 1.45 | 2.52 | 0.33 | 1.08 | 1.49 | 0.10 | 1.03 | 0.85 | 1.40 |
+| `gpt-6.1-terra` | 0.94 | 1.87 | 1.89 | 0.44 | 1.30 | 1.49 | 0.10 | 1.03 | 0.97 | 0.80 |
+| `gemini-3.8-flash` ¹ | 0.78 | 1.45 | 2.52 | 1.22 | 1.62 | 2.17 | 0.10 | 0.92 | 1.34 | 0.60 |
+| `claude-opus-5.5` | 0.31 | 1.24 | 1.89 | 1.33 | 1.41 | 3.09 | 0.10 | 1.15 | 1.09 | 0.60 |
+| `gemini-4-hydrogen` | 0.78 | 0.93 | 2.73 | 0.33 | 1.19 | 1.37 | 0.21 | 1.03 | 1.09 | 0.70 |
+| `gemini-4-carbon` | 0.39 | 1.14 | 2.10 | 0.33 | 0.86 | 1.26 | 0.10 | 0.80 | 0.97 | 0.50 |
+| `gemini-4-argon` | 0.47 | 0.83 | 2.73 | 0.33 | 0.97 | 1.26 | 0.10 | 1.15 | 0.97 | 0.60 |
+| `claude-sonnet-5.5` | 0.39 | 4.35 | 1.68 | 1.55 | 1.73 | 1.03 | 0.10 | 1.15 | 1.22 | 0.80 |
+| `kimi-k3` | 0.86 | 1.66 | 2.73 | 0.44 | 1.73 | 1.49 | 0.10 | 1.03 | 1.09 | 0.80 |
+| `claude-haiku-5.5` | 1.09 | 4.04 | 3.57 | 1.66 | 4.11 | 2.06 | 0.51 | 1.03 | 0.97 | 0.80 |
+| `qwen3.8-flash` ² | 0.78 | 2.18 | 1.89 | 0.44 | 3.03 | 2.06 | 0.31 | 0.80 | 1.09 | 1.30 |
+| `qwen3.8-27b` | 1.02 | 2.90 | 4.83 | 0.66 | 2.59 | 1.94 | 0.21 | 1.15 | 1.09 | 1.20 |
+| `gpt-6-luna` | 0.86 | 3.83 | 1.47 | 2.77 | 8.65 | 2.51 | 0.51 | 1.26 | 1.46 | 1.80 |
+
+**Czech**
+
+| Preset | `cz-01` | `cz-02` | `cz-03` | `cz-04` | `cz-05` | `cz-06` | `cz-07` | `cz-08` | `cz-09` | `cz-10` |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| *Reference characters* | 1215 | 256 | 717 | 527 | 569 | 792 | 939 | 285 | 1001 | 855 |
+| `gpt-6.2-sol` | 0.74 | 3.91 | 1.95 | 7.78 | 4.22 | 9.09 | 2.24 | 3.86 | 1.50 | 0.94 |
+| `gpt-6.2-astra` | 0.49 | 2.73 | 2.23 | 5.69 | 10.19 | 11.11 | 3.51 | 4.56 | 1.10 | 1.05 |
+| `muse-wonder` | 0.66 | 1.95 | 3.21 | 8.35 | 5.45 | 7.45 | 2.56 | 4.56 | 1.50 | 0.94 |
+| `gpt-6.1-terra` | 0.99 | 5.08 | 1.53 | 7.40 | 4.57 | 9.97 | 2.34 | 4.91 | 1.10 | 1.05 |
+| `gemini-3.8-flash` ¹ | 0.58 | 1.56 | 2.37 | 12.52 | 5.10 | 9.97 | 3.83 | 4.56 | 1.80 | 2.11 |
+| `claude-opus-5.5` | 0.58 | 6.64 | 1.81 | 9.68 | 7.73 | 9.60 | 2.98 | 4.21 | 1.60 | 1.99 |
+| `gemini-4-hydrogen` | 0.58 | 1.56 | 1.12 | 10.63 | 5.62 | 4.92 | 1.60 | 3.51 | 1.40 | 1.05 |
+| `gemini-4-carbon` | 0.58 | 1.56 | 1.12 | 7.59 | 4.39 | 4.80 | 1.70 | 4.21 | 1.60 | 1.05 |
+| `gemini-4-argon` | 0.58 | 1.17 | 1.39 | 5.12 | 4.39 | 8.08 | 2.13 | 4.21 | 1.10 | 1.05 |
+| `claude-sonnet-5.5` | 1.40 | 4.69 | 2.09 | 9.11 | 12.13 | 14.14 | 5.86 | 7.02 | 2.50 | 1.87 |
+| `kimi-k3` | 3.79 | 10.55 | 9.48 | 9.87 | 10.72 | 19.07 | 8.63 | 4.91 | 2.10 | 5.03 |
+| `claude-haiku-5.5` | 3.87 | 17.97 | 7.81 | 10.06 | 16.87 | 23.99 | 10.12 | 10.18 | 2.70 | 3.16 |
+| `qwen3.8-flash` ² | 6.34 | 18.36 | 12.83 | 11.20 | 18.28 | 16.41 | 11.50 | 7.37 | 3.30 | 10.18 |
+| `qwen3.8-27b` | 7.90 | 25.78 | 19.94 | 13.85 | 24.08 | 25.38 | 19.49 | 6.32 | 4.80 | 5.85 |
+| `gpt-6-luna` | 17.61 | 47.66 | 20.08 | 13.66 | 34.45 | 67.30 | 12.99 | 11.93 | 6.19 | 20.00 |
+
+**Slovak**
+
+| Preset | `sk-01` | `sk-02` | `sk-03` | `sk-04` | `sk-05` | `sk-06` | `sk-07` | `sk-08` | `sk-09` | `sk-10` |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| *Reference characters* | 986 | 629 | 2154 | 2078 | 1868 | 859 | 2397 | 1910 | 685 | 954 |
+| `gpt-6.2-sol` | 8.82 | 4.77 | 21.87 (11.10) | 3.66 | 4.07 | 3.73 | 3.80 | 4.35 | 0.88 | 1.68 |
+| `gpt-6.2-astra` | 12.98 | 9.54 | 18.99 (11.56) | 4.33 | 4.82 | 5.94 | 3.50 | 4.82 | 1.17 | 1.47 |
+| `muse-wonder` | 17.55 | 10.97 | 21.68 (10.77) | 4.04 | 5.14 | 4.66 | 4.42 | 6.70 | 1.90 | 1.68 |
+| `gpt-6.1-terra` | 15.52 | 8.11 | 22.38 (11.79) | 3.51 | 6.05 | 4.77 | 5.01 | 5.92 | 1.17 | 2.20 |
+| `gemini-3.8-flash` ¹ | 16.23 | 7.79 | 21.91 (11.10) | 4.52 | 4.55 | 3.49 | 2.88 | 4.50 | 1.46 | 1.68 |
+| `claude-opus-5.5` | 11.66 | 8.11 | 21.63 (11.05) | 5.15 | 5.89 | 6.29 | 3.50 | 5.50 | 2.34 | 1.78 |
+| `gemini-4-hydrogen` | 8.72 | blocked | 21.82 (10.96) | 3.61 | 3.96 | 3.26 | 3.13 | 4.19 | 1.02 | 1.57 |
+| `gemini-4-carbon` | 6.80 | blocked | 18.57 | 3.66 | 3.27 | 3.14 | 2.63 | 4.35 | 1.90 | 1.57 |
+| `gemini-4-argon` | 8.62 | blocked | 16.81 | 3.56 | 3.37 | 3.14 | 3.30 | 3.61 | 1.90 | 1.57 |
+| `claude-sonnet-5.5` | 18.36 | 9.70 | 22.33 (11.88) | 5.39 | 5.94 | 5.94 | 5.05 | 5.08 | 3.36 | 3.35 |
+| `kimi-k3` | 20.89 | 18.28 | 18.94 | 5.00 | 5.41 | 5.70 | 6.17 | 7.85 | 4.67 | 5.45 |
+| `claude-haiku-5.5` | 28.90 | 17.81 | 21.31 (16.02) | 6.74 | 9.48 | 5.82 | 6.72 | 10.73 | 3.65 | 6.08 |
+| `qwen3.8-flash` ² | 32.05 | 18.76 | 23.77 (13.65) | 4.72 | 8.30 | 7.22 | 9.55 | 10.63 | 9.20 | 7.97 |
+| `qwen3.8-27b` | 46.25 | 29.25 | 20.15 | 8.33 | 10.76 | 11.41 | 13.18 | 15.65 | 12.70 | 11.53 |
+| `gpt-6-luna` | 61.87 | 53.90 | 21.54 (12.07) | 6.98 | 9.53 | 8.85 | 8.55 | 12.51 | 18.25 | 16.14 |
+
+- **The best models are level with PERO.** GPT-6.2 Sol (3.00 %) and PERO 2022 (3.14 %) are too close to rank. The best hosted models are ahead in English and Slovak, PERO 2022 in Czech (1.59 % against 2.45 % for Gemini 4 Carbon).
+- **Price and accuracy:** Gemini 3.8 Flash (3.65 %, $0.34 per 100 pages) and GPT-6.1 Terra (3.62 %, $1.00) are close to GPT-6.2 Astra (3.52 %, $7.64). Claude Haiku 5.5 and Qwen3.8 Flash cost $0.05 to $0.06, with about twice the error.
+- **Google's `RECITATION` filter** stops an answer that resembles a known text. On Vertex it blocked `sk-02` for all three Gemini 4 models, which raises their Slovak fCER. Without `sk-02`, the mean fCER is 2.84 % for Hydrogen, 3.00 % for Carbon, 3.04 % for Argon and 3.01 % for GPT-6.2 Sol. On AI Studio, Carbon and Hydrogen also lost `sk-09` and `sk-10`, again on a retry.
+- **`sk-03`** is the only page where fCER and CER differ, so reading order matters mainly there. Most models get 11 to 14 % fCER on it, the others 16 to 20 %.
+
+Limitations:
+
+- **One run on 30 pages.** Small differences mean nothing: Gemini 4 Carbon got 4.89 % fCER on AI Studio and 6.34 % on Vertex on the same seven Slovak pages.
+- **The references contain errors.** At 198 places, at least 8 of 10 strong models agree on another word than the reference. These places have not been checked by hand yet; some may be the writer's own spelling, corrected by the models.
+- **Copied texts.** Some pages are copied from books, and a model that knows the text may fill in words it cannot read.
+- **Not done yet:** the `dev-01` runs of the nine new presets, and the comparison of image detail, reasoning effort and prompts.
 
 ## Tests
 
